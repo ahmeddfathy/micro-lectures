@@ -1,0 +1,158 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="icon" href="data:,"><title>Java 2، محاضرة 2: ملخص</title><style>*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px}body{margin:0;background:#fff;color:#111;font:18px/1.6 "Segoe UI",Tahoma,Arial,sans-serif}main{max-width:820px;margin:auto;padding:26px 18px 60px}p,dl,dd,ul,ol{margin:0;padding:0}
+h1,h2,h3,h4{font-family:Cambria,"Noto Serif",Georgia,serif;margin:0;line-height:1.3}h1{font-size:clamp(34px,8vw,48px);text-align:right}.i{margin-top:8px;color:#0b2f86;max-width:40em}
+nav{position:sticky;top:0;background:#fff;border-bottom:2px solid #d3deef;z-index:3}nav div{max-width:820px;margin:auto;padding:10px 18px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}nav a{width:42px;height:42px;border:2px solid #1553cf;border-radius:50%;display:grid;place-items:center;text-decoration:none;color:#1553cf;font:700 18px Consolas,monospace}nav a:hover{background:#e9f0fd}nav button{height:42px;margin-inline-start:auto;border:2px solid #1553cf;border-radius:22px;background:#fff;color:#1553cf;font:600 16px "Segoe UI",Tahoma,sans-serif;padding:0 16px;cursor:pointer}nav button[aria-pressed=true]{background:#1553cf;color:#fff}:focus-visible{outline:3px solid #ffb020;outline-offset:2px}
+section{margin-top:44px;border-top:3px solid #1553cf;padding-top:22px}h2{display:flex;gap:16px;font-size:30px}h2>span:first-child{color:#1553cf;font:400 44px/1 Consolas,monospace}h2 small{display:block;font:16px/1.5 "Segoe UI",sans-serif;color:#565d6b;text-align:right}
+h3{font-size:24px;margin:34px 0 8px;color:#0b2f86}h3 small{font:16px "Segoe UI",sans-serif;color:#565d6b;margin-inline-start:10px}h4{font-size:20px;margin:24px 0 8px}h4[dir]{text-align:left}
+dl>div{border-top:1px solid #d3deef;padding:9px 0}dt{font:700 20px/1.35 Cambria,Georgia,serif;color:#1553cf;direction:ltr;text-align:left}dd[lang]{direction:ltr;text-align:left}.ar,.w{color:#0b2f86;font-size:17px}
+.f{direction:ltr;text-align:left;white-space:pre-wrap;font:700 17px/1.5 Consolas,monospace;background:#e9f0fd;color:#0b2f86;border-radius:10px;padding:8px 14px;margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:16px;text-align:left}th,td{border-bottom:1px solid #d3deef;padding:8px 10px 8px 0;vertical-align:top;overflow-wrap:break-word}th{color:#1553cf}@media(max-width:430px){table{font-size:15px}th,td{padding-right:7px}}
+.n{color:#565d6b;font-size:16px}ol{counter-reset:q;list-style:none}ol>li{counter-increment:q;border-top:1px solid #d3deef;padding:12px 0 12px 44px;position:relative;break-inside:avoid;direction:ltr;text-align:left}ol>li::before{content:counter(q);position:absolute;left:0;top:12px;font:700 18px/1.6 Consolas,monospace;color:#1553cf}
+.q{font-weight:600}.a{white-space:pre-line;margin-top:4px;color:#0b2f86}.a b{color:#1553cf}.w{direction:rtl;text-align:right;margin-top:4px}ul{list-style:none;margin-top:6px}ul li{padding:3px 10px;border-radius:10px;width:fit-content;max-width:100%}ul i{font:700 16px Consolas,monospace;margin-right:10px;color:#565d6b}ul .ok{background:#1553cf;color:#fff;font-weight:600}ul .ok i{color:#fff}
+.hide ol>li{cursor:pointer}.hide ol>li:not(.on) :is(.a,.w){visibility:hidden}.hide ol>li:not(.on) .ok,.hide ol>li:not(.on) .ok i{background:none;color:inherit;font-weight:400}.hide ol>li:not(.on) .ok i{color:#565d6b;font-weight:700}
+@media print{nav{display:none}body{font-size:11.5pt}main{max-width:none;padding:0}section{break-before:page;margin:0}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}dl>div,tr{break-inside:avoid}h3,h4{break-after:avoid}}h3[id^=t]{scroll-margin-top:36px}.nav2{gap:6px}nav a.on{background:#1553cf;color:#fff}nav a.h{width:auto;padding:0 12px;border-radius:22px;font:600 16px "Segoe UI",Tahoma,sans-serif}@media(max-width:430px){nav a{width:36px;height:40px}nav div{gap:6px;padding:10px 14px}nav a.h{padding:0 9px}}section{border:0;margin-top:0;padding-top:0}html{scroll-padding-top:86px}
+.tb{display:flex;gap:10px;margin:22px 0 6px}.tb a,.nx{flex:1;text-align:center;border:2px solid #1553cf;border-radius:28px;padding:9px 12px;color:#1553cf;text-decoration:none;font-weight:600}.tb a[aria-current]{background:#1553cf;color:#fff}.nx{display:block;background:#1553cf;color:#fff;margin-top:36px}
+.jp{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:14px}.jp a{color:#1553cf;padding:6px 0}.hb{position:sticky;top:66px;z-index:2;margin:16px 0 0;border:2px solid #1553cf;border-radius:24px;background:#fff;color:#1553cf;font:600 17px "Segoe UI",Tahoma,sans-serif;padding:8px 20px;cursor:pointer}.hb[aria-pressed=true]{background:#1553cf;color:#fff}
+.u{border-top:2px solid #d3deef;padding:22px 0 26px}.u h2{font-size:26px}.u .tb{margin:16px 0 0}@media print{.tb,.jp,.hb,.nx{display:none}}.df{padding:11px 0;border-top:1px solid #d3deef}.dt{font:700 20px/1.35 Cambria,Georgia,serif;color:#1553cf;direction:ltr;text-align:left}.de{direction:ltr;text-align:left}.tx{background:#e9f0fd;color:#0b2f86;border-radius:14px;padding:10px 16px;margin:12px 0}h3 small[dir]{display:block;margin:0;text-align:right}.bl li{width:auto;border-radius:0;padding:7px 0 7px 24px;position:relative;direction:ltr;text-align:left}.bl li::before{content:'';position:absolute;left:3px;top:17px;width:9px;height:9px;border-radius:50%;background:#1553cf}.bl span{display:block}.bl .ar{direction:rtl;text-align:right}.tw{overflow-x:auto}@media(max-width:430px){.w4{min-width:460px}}details{margin-top:44px;border-top:3px solid #1553cf;padding-top:18px}summary{cursor:pointer;font:700 24px/1.4 Cambria,Georgia,serif;color:#0b2f86}@media print{.df,li{break-inside:avoid}}h3[id^=t]{scroll-margin-top:36px}pre{direction:ltr;text-align:left;margin:10px 0 0;overflow-x:auto;font:14px/1.55 Consolas,"Courier New",monospace;tab-size:2}.cd{border:1px solid #d3deef;border-radius:10px;padding:12px 14px;color:#111;background:#fff}.cd b{color:#1553cf;font-weight:700}.cd i{color:#1d6b3a;font-style:normal}.cd s{color:#5b6472;text-decoration:none}.ou{background:#0b2f86;color:#fff;border-radius:10px;padding:10px 14px}.er{background:#fff;color:#b3261e;border:1px solid #b3261e;border-radius:10px;padding:10px 14px;white-space:pre-wrap;overflow-wrap:anywhere}.lb{direction:ltr;text-align:left;font-size:15px;color:#565d6b;margin-top:8px}.lb+pre{margin-top:2px}figure{margin:14px 0 0;direction:ltr;text-align:left}figure img{display:block;max-width:100%;height:auto;border:1px solid #d3deef;border-radius:8px}figcaption{font-size:15px;color:#565d6b}.tg{display:inline-block;font:600 14px "Segoe UI",sans-serif;color:#fff;background:#0b2f86;border-radius:12px;padding:1px 10px;margin-left:8px}.hide ol>li:not(.on) .z{visibility:hidden}.tx{overflow-wrap:break-word}@media(max-width:430px){pre{font-size:12px}.cd,.ou{padding:9px 8px}ol>li pre{margin-left:-30px}ol>li{padding-left:30px}}@media print{pre{white-space:pre-wrap}.cd{break-inside:avoid}}</style></head><body><nav aria-label="المحاضرات"><div><a class="h" href="../">الرئيسية</a><a href="../1/" aria-label="محاضرة 1">1</a><a href="../2/" class=on aria-label="محاضرة 2">2</a><a href="../3/" aria-label="محاضرة 3">3</a><a href="../4/" aria-label="محاضرة 4">4</a><a href="../5/" aria-label="محاضرة 5">5</a><a href="../6/" aria-label="محاضرة 6">6</a></div></nav><main><h2><span>2</span><span>الـ <bdi dir="ltr">super</bdi> والـ <bdi dir="ltr">Polymorphism</bdi><small lang="en" dir="ltr">super, this, polymorphism, upcasting, final</small></span></h2><div class="tb"><a href="./" aria-current=page>الملخص</a><a href="./questions/">حل الأسئلة (25)</a></div><div class="jp"><a href="#s1">الـ <bdi dir="ltr">super</bdi></a><a href="#s2">الـ <bdi dir="ltr">this</bdi></a><a href="#s3">الـ <bdi dir="ltr">Polymorphism</bdi></a><a href="#s4">الـ <bdi dir="ltr">Overriding</bdi></a><a href="#s5">الـ <bdi dir="ltr">Upcasting</bdi></a><a href="#s6">الـ <bdi dir="ltr">final</bdi></a></div><h3 id="s1">الـ <bdi dir="ltr">super</bdi><small lang="en" dir="ltr">The super keyword</small></h3><div class="df"><p class="dt">super</p><p class="de" lang="en">A reference variable that is used to refer to parent class objects.</p><p class="ar">بتنادي الأب.</p></div><h4 dir="ltr">3 uses</h4><ul class="bl"><li><span lang="en">With variables: super.x</span><span class="ar">متغير الأب.</span></li><li><span lang="en">With methods: super.print()</span><span class="ar"><bdi dir="ltr">method</bdi> الأب.</span></li><li><span lang="en">With constructors: super(...)</span><span class="ar"><bdi dir="ltr">constructor</bdi> الأب.</span></li></ul><h4 dir="ltr">Inheritance and constructors</h4><ul class="bl"><li><span lang="en">Constructors are not inherited.</span><span class="ar">الـ <bdi dir="ltr">constructor</bdi> مبيتورثش.</span></li><li><span lang="en">When a subclass object is created, the superclass constructor is executed first.</span><span class="ar">الأب بيشتغل الأول دايمًا.</span></li><li><span lang="en">The superclass constructor can be called explicitly with super.</span><span class="ar">وبنكتبها أول سطر في <bdi dir="ltr">constructor</bdi> الابن.</span></li></ul><h4 dir="ltr">super with constructors</h4><pre class="cd" tabindex="0"><code><b>class</b> A {
+  <b>int</b> number;
+  A(<b>int</b> n) {
+    number = n;
+    System.out.println(<i>"A: "</i> + number);
+  }
+}
+<b>class</b> B <b>extends</b> A {
+  <b>int</b> value;
+  B(<b>int</b> n, <b>int</b> v) {
+    <b>super</b>(n);  <s>// calls A(int n)</s>
+    value = v;
+    System.out.println(<i>"B: "</i> + value);
+  }
+}
+<b>class</b> C <b>extends</b> B {
+  <b>int</b> data;
+  C(<b>int</b> n, <b>int</b> v, <b>int</b> d) {
+    <b>super</b>(n, v);  <s>// calls B(int, int)</s>
+    data = d;
+    System.out.println(<i>"C: "</i> + data);
+  }
+}
+<s>// inside main</s>
+C obj = <b>new</b> C(10, 20, 30);
+System.out.println(obj.number + obj.value);</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">A: 10
+B: 20
+C: 30
+30</pre><p class="tx">الترتيب: الجد، ثم الأب، ثم الابن. وآخر سطر جمع <bdi dir="ltr">10 + 20</bdi>.</p><h4 dir="ltr">super with methods and variables</h4><pre class="cd" tabindex="0"><code><b>class</b> Person {
+  String type = <i>"person"</i>;
+  <b>void</b> hello() {
+    System.out.println(<i>"hello you are a person"</i>);
+  }
+}
+<b>class</b> Student <b>extends</b> Person {
+  String type = <i>"student"</i>;
+  <b>void</b> hello() {
+    <b>super</b>.hello();
+    System.out.println(<i>"hello student"</i>);
+    System.out.println(<b>super</b>.type + <i>" "</i> + type);
+  }
+}
+<s>// inside main</s>
+Student s = <b>new</b> Student();
+s.hello();</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">hello you are a person
+hello student
+person student</pre><p class="tx">نادينا نسخة الأب الأول، وبعدها كملنا بشغل الابن.</p><h3 id="s2">الـ <bdi dir="ltr">this</bdi><small lang="en" dir="ltr">The this keyword</small></h3><div class="df"><p class="dt">this</p><p class="de" lang="en">Refers to the current object in a method or constructor.</p><p class="ar">الـ <bdi dir="ltr">object</bdi> اللي شغال دلوقتي.</p></div><p class="tx">أشهر استخدام: لما اسم الـ <bdi dir="ltr">parameter</bdi> يبقى زي اسم الـ <bdi dir="ltr">attribute</bdi>، <bdi dir="ltr">this</bdi> بتفرّق بينهم.</p><h4 dir="ltr">With and without this</h4><pre class="cd" tabindex="0"><code><b>class</b> Employee {
+  String id, job;
+  Employee(String id, String job) {
+    id = id;  <s>// wrong: changes nothing</s>
+    <b>this</b>.job = job;  <s>// right</s>
+  }
+}
+<s>// inside main</s>
+Employee e = <b>new</b> Employee(<i>"E1"</i>, <i>"IT"</i>);
+System.out.println(e.id);
+System.out.println(e.job);</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">null
+IT</pre><p class="tx">من غير <bdi dir="ltr">this</bdi>، الـ <bdi dir="ltr">parameter</bdi> اتساوى بنفسه، والـ <bdi dir="ltr">attribute</bdi> فضل <bdi dir="ltr">null</bdi>. الكود بيشتغل من غير <bdi dir="ltr">error</bdi>، فالغلطة دي بتتداري.</p><h3 id="s3">الـ <bdi dir="ltr">Polymorphism</bdi><small lang="en" dir="ltr">Polymorphism and overloading</small></h3><div class="df"><p class="dt">Polymorphism</p><p class="de" lang="en">Means "many forms". It allows us to perform a single action in different ways.</p><p class="ar">نفس الفعل بأشكال مختلفة: كل حيوان بيعمل صوت، بس كل واحد بصوته.</p></div><h4 dir="ltr">Two ways</h4><ul class="bl"><li><span lang="en">Method Overloading</span><span class="ar">في نفس الـ <bdi dir="ltr">class</bdi>.</span></li><li><span lang="en">Method Overriding (Dynamic Binding or Late Binding)</span><span class="ar">بين الأب والابن.</span></li></ul><div class="df"><p class="dt">Method overloading</p><p class="de" lang="en">Methods with the same name but different signatures: number of parameters, type of parameters, or both.</p><p class="ar">نفس الاسم، والـ <bdi dir="ltr">parameters</bdi> مختلفة.</p></div><h4 dir="ltr">Overloading</h4><pre class="cd" tabindex="0"><code><b>class</b> Product {
+  <b>int</b> multiply(<b>int</b> a, <b>int</b> b) {
+    <b>return</b> a * b;
+  }
+  <b>int</b> multiply(<b>int</b> a, <b>int</b> b, <b>int</b> c) {
+    <b>return</b> a * b * c;
+  }
+  <b>double</b> multiply(<b>double</b> a, <b>double</b> b) {
+    <b>return</b> a * b;
+  }
+}
+<s>// inside main</s>
+Product ob = <b>new</b> Product();
+System.out.println(ob.multiply(1, 2));
+System.out.println(ob.multiply(1, 2, 3));
+System.out.println(ob.multiply(1.5, 2.0));</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">2
+6
+3.0</pre><p class="tx"><bdi dir="ltr">Java</bdi> بتختار حسب عدد ونوع اللي بعته.</p><h4 dir="ltr">Return type is not enough</h4><pre class="cd" tabindex="0"><code><b>class</b> T {
+  <b>int</b> f(<b>int</b> a) { <b>return</b> a; }
+  <b>double</b> f(<b>int</b> a) { <b>return</b> a; }
+}</code></pre><p class="lb">Compile error</p><pre class="er">error: method f(int) is already defined in class T</pre><p class="tx">تغيير الـ <bdi dir="ltr">return type</bdi> لوحده مش <bdi dir="ltr">overloading</bdi>.</p><h3 id="s4">الـ <bdi dir="ltr">Overriding</bdi><small lang="en" dir="ltr">Method overriding</small></h3><div class="df"><p class="dt">Overriding</p><p class="de" lang="en">A subclass provides its own implementation of a method that already exists in its superclass.</p><p class="ar">الابن بيعيد كتابة <bdi dir="ltr">method</bdi> الأب بطريقته.</p></div><h4 dir="ltr">3 rules</h4><ul class="bl"><li><span lang="en">There must be an IS-A relationship (inheritance).</span><span class="ar">لازم وراثة.</span></li><li><span lang="en">Same method name as in the parent class.</span><span class="ar">نفس الاسم.</span></li><li><span lang="en">Same parameters as in the parent class.</span><span class="ar">نفس الـ <bdi dir="ltr">parameters</bdi>.</span></li></ul><h4 dir="ltr">Two names</h4><div class="tw"><table dir="ltr"><tr><th>Name</th><th>Where</th></tr><tr><td>Overriding method</td><td>In the subclass (the new one)</td></tr><tr><td>Overridden method</td><td>In the superclass (the replaced one)</td></tr></table></div><h4 dir="ltr">Overriding</h4><pre class="cd" tabindex="0"><code><b>class</b> Animal {
+  <b>void</b> makeSound() {
+    System.out.println(<i>"Animal makes a sound"</i>);
+  }
+}
+<b>class</b> Dog <b>extends</b> Animal {
+  @Override
+  <b>void</b> makeSound() {
+    System.out.println(<i>"Dog barks"</i>);
+  }
+}
+<s>// inside main</s>
+Animal a = <b>new</b> Animal();
+Dog d = <b>new</b> Dog();
+a.makeSound();
+d.makeSound();</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">Animal makes a sound
+Dog barks</pre><p class="tx">الـ <bdi dir="ltr">@Override</bdi> اختيارية، بس بتخلي الـ <bdi dir="ltr">compiler</bdi> ينبهك لو غلطت في الاسم.</p><h4 dir="ltr">Overloading vs overriding</h4><div class="tw"><table dir="ltr"><tr><th></th><th>Overloading</th><th>Overriding</th></tr><tr><td>Where</td><td>Same class</td><td>Parent and child</td></tr><tr><td>Parameters</td><td>Different</td><td>Same</td></tr><tr><td>Inheritance</td><td>Not needed</td><td>Needed</td></tr></table></div><h3 id="s5">الـ <bdi dir="ltr">Upcasting</bdi><small lang="en" dir="ltr">Upcasting and polymorphic variables</small></h3><div class="df"><p class="dt">Upcasting</p><p class="de" lang="en">Assigning a subclass (child) object to a superclass (parent) reference.</p><p class="ar">الجهاز كلب، بس بنتعامل معاه كحيوان.</p></div><h4 dir="ltr">Upcasting</h4><pre class="cd" tabindex="0"><code><b>class</b> Animal {
+  <b>void</b> eat() {
+    System.out.println(<i>"Animal eats food"</i>);
+  }
+}
+<b>class</b> Dog <b>extends</b> Animal {
+  <b>void</b> eat() {
+    System.out.println(<i>"Dog eats meat"</i>);
+  }
+  <b>void</b> bark() {
+    System.out.println(<i>"Dog barks loudly"</i>);
+  }
+}
+<s>// inside main</s>
+Animal animal = <b>new</b> Dog();
+animal.eat();</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">Dog eats meat</pre><p class="tx">القاعدة: النوع اللي على الشمال بيحدد تقدر تنادي إيه، والـ <bdi dir="ltr">object</bdi> اللي على اليمين بيحدد أنهي نسخة تشتغل.</p><h4 dir="ltr">The parent reference cannot see bark()</h4><pre class="cd" tabindex="0"><code><b>class</b> Animal {
+  <b>void</b> eat() { }
+}
+<b>class</b> Dog <b>extends</b> Animal {
+  <b>void</b> eat() { }
+  <b>void</b> bark() { }
+}
+<s>// inside main</s>
+Animal animal = <b>new</b> Dog();
+animal.bark();</code></pre><p class="lb">Compile error</p><pre class="er">error: cannot find symbol</pre><p class="tx">الـ <bdi dir="ltr">bark()</bdi> مش موجودة عند الأب.</p><p class="tx">خد بالك: مكتوب في المحاضرة إن الـ <bdi dir="ltr">parent object</bdi> يقدر ينادي كل <bdi dir="ltr">methods</bdi> الابن. المقصود اللي معمول لها <bdi dir="ltr">override</bdi> بس، والمثال اللي فوق من نفس المحاضرة بيأكد ده.</p><div class="df"><p class="dt">Polymorphic variable</p><p class="de" lang="en">A reference variable that can refer to objects of different classes at different times, as long as they share a common parent.</p><p class="ar">متغير واحد، بيشاور كل شوية على نوع.</p></div><h4 dir="ltr">Polymorphic variable</h4><pre class="cd" tabindex="0"><code><b>class</b> Animal {
+  <b>void</b> sound() { System.out.println(<i>"generic"</i>); }
+}
+<b>class</b> Dog <b>extends</b> Animal {
+  <b>void</b> sound() { System.out.println(<i>"Dog barks"</i>); }
+}
+<b>class</b> Cat <b>extends</b> Animal {
+  <b>void</b> sound() { System.out.println(<i>"Cat meows"</i>); }
+}
+<s>// inside main</s>
+Animal animal;
+animal = <b>new</b> Dog();
+animal.sound();
+animal = <b>new</b> Cat();
+animal.sound();
+animal = <b>new</b> Animal();
+animal.sound();</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">Dog barks
+Cat meows
+generic</pre><h3 id="s6">الـ <bdi dir="ltr">final</bdi><small lang="en" dir="ltr">The final keyword</small></h3><div class="df"><p class="dt">final</p><p class="de" lang="en">Used to denote constants. It can be used with variables, methods and classes.</p><p class="ar">يعني نهائي، ممنوع التغيير.</p></div><h4 dir="ltr">final with</h4><div class="tw"><table dir="ltr"><tr><th>With</th><th>Meaning</th></tr><tr><td>Variable</td><td>Its value cannot be changed</td></tr><tr><td>Method</td><td>Cannot be overridden</td></tr><tr><td>Class</td><td>Cannot be extended (inherited)</td></tr></table></div><h4 dir="ltr">final variable</h4><pre class="cd" tabindex="0"><code><s>// inside main</s>
+<b>final</b> <b>int</b> AGE = 32;
+AGE = 45;</code></pre><p class="lb">Compile error</p><pre class="er">error: cannot assign a value to final variable AGE</pre><h4 dir="ltr">final method</h4><pre class="cd" tabindex="0"><code><b>class</b> Demo {
+  <b>final</b> <b>void</b> display() { }
+}
+<b>class</b> Child <b>extends</b> Demo {
+  <b>void</b> display() { }
+}</code></pre><p class="lb">Compile error</p><pre class="er">error: display() in Child cannot override display() in Demo</pre><h4 dir="ltr">final class</h4><pre class="cd" tabindex="0"><code><b>final</b> <b>class</b> FinalClass { }
+<b>class</b> Child <b>extends</b> FinalClass { }</code></pre><p class="lb">Compile error</p><pre class="er">error: cannot inherit from final FinalClass</pre><details><summary>مراجعة سريعة</summary><dl><div><dt>super</dt><dd lang="en">The parent: super.x, super.f(), super(...).</dd></div><div><dt>this</dt><dd lang="en">The current object.</dd></div><div><dt>Constructor order</dt><dd lang="en">Parent first, then child.</dd></div><div><dt>Overloading</dt><dd lang="en">Same name, different parameters.</dd></div><div><dt>Overriding</dt><dd lang="en">Same name, same parameters, in the subclass.</dd></div><div><dt>Upcasting</dt><dd lang="en">Parent p = new Child();</dd></div><div><dt>final</dt><dd lang="en">Variable: no change. Method: no override. Class: no extend.</dd></div></dl></details><a class="nx" href="questions/">حل أسئلة المحاضرة</a></main></body></html>

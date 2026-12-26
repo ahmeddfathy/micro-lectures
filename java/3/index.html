@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="icon" href="data:,"><title>Java 2، محاضرة 3: ملخص</title><style>*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px}body{margin:0;background:#fff;color:#111;font:18px/1.6 "Segoe UI",Tahoma,Arial,sans-serif}main{max-width:820px;margin:auto;padding:26px 18px 60px}p,dl,dd,ul,ol{margin:0;padding:0}
+h1,h2,h3,h4{font-family:Cambria,"Noto Serif",Georgia,serif;margin:0;line-height:1.3}h1{font-size:clamp(34px,8vw,48px);text-align:right}.i{margin-top:8px;color:#0b2f86;max-width:40em}
+nav{position:sticky;top:0;background:#fff;border-bottom:2px solid #d3deef;z-index:3}nav div{max-width:820px;margin:auto;padding:10px 18px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}nav a{width:42px;height:42px;border:2px solid #1553cf;border-radius:50%;display:grid;place-items:center;text-decoration:none;color:#1553cf;font:700 18px Consolas,monospace}nav a:hover{background:#e9f0fd}nav button{height:42px;margin-inline-start:auto;border:2px solid #1553cf;border-radius:22px;background:#fff;color:#1553cf;font:600 16px "Segoe UI",Tahoma,sans-serif;padding:0 16px;cursor:pointer}nav button[aria-pressed=true]{background:#1553cf;color:#fff}:focus-visible{outline:3px solid #ffb020;outline-offset:2px}
+section{margin-top:44px;border-top:3px solid #1553cf;padding-top:22px}h2{display:flex;gap:16px;font-size:30px}h2>span:first-child{color:#1553cf;font:400 44px/1 Consolas,monospace}h2 small{display:block;font:16px/1.5 "Segoe UI",sans-serif;color:#565d6b;text-align:right}
+h3{font-size:24px;margin:34px 0 8px;color:#0b2f86}h3 small{font:16px "Segoe UI",sans-serif;color:#565d6b;margin-inline-start:10px}h4{font-size:20px;margin:24px 0 8px}h4[dir]{text-align:left}
+dl>div{border-top:1px solid #d3deef;padding:9px 0}dt{font:700 20px/1.35 Cambria,Georgia,serif;color:#1553cf;direction:ltr;text-align:left}dd[lang]{direction:ltr;text-align:left}.ar,.w{color:#0b2f86;font-size:17px}
+.f{direction:ltr;text-align:left;white-space:pre-wrap;font:700 17px/1.5 Consolas,monospace;background:#e9f0fd;color:#0b2f86;border-radius:10px;padding:8px 14px;margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:16px;text-align:left}th,td{border-bottom:1px solid #d3deef;padding:8px 10px 8px 0;vertical-align:top;overflow-wrap:break-word}th{color:#1553cf}@media(max-width:430px){table{font-size:15px}th,td{padding-right:7px}}
+.n{color:#565d6b;font-size:16px}ol{counter-reset:q;list-style:none}ol>li{counter-increment:q;border-top:1px solid #d3deef;padding:12px 0 12px 44px;position:relative;break-inside:avoid;direction:ltr;text-align:left}ol>li::before{content:counter(q);position:absolute;left:0;top:12px;font:700 18px/1.6 Consolas,monospace;color:#1553cf}
+.q{font-weight:600}.a{white-space:pre-line;margin-top:4px;color:#0b2f86}.a b{color:#1553cf}.w{direction:rtl;text-align:right;margin-top:4px}ul{list-style:none;margin-top:6px}ul li{padding:3px 10px;border-radius:10px;width:fit-content;max-width:100%}ul i{font:700 16px Consolas,monospace;margin-right:10px;color:#565d6b}ul .ok{background:#1553cf;color:#fff;font-weight:600}ul .ok i{color:#fff}
+.hide ol>li{cursor:pointer}.hide ol>li:not(.on) :is(.a,.w){visibility:hidden}.hide ol>li:not(.on) .ok,.hide ol>li:not(.on) .ok i{background:none;color:inherit;font-weight:400}.hide ol>li:not(.on) .ok i{color:#565d6b;font-weight:700}
+@media print{nav{display:none}body{font-size:11.5pt}main{max-width:none;padding:0}section{break-before:page;margin:0}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}dl>div,tr{break-inside:avoid}h3,h4{break-after:avoid}}h3[id^=t]{scroll-margin-top:36px}.nav2{gap:6px}nav a.on{background:#1553cf;color:#fff}nav a.h{width:auto;padding:0 12px;border-radius:22px;font:600 16px "Segoe UI",Tahoma,sans-serif}@media(max-width:430px){nav a{width:36px;height:40px}nav div{gap:6px;padding:10px 14px}nav a.h{padding:0 9px}}section{border:0;margin-top:0;padding-top:0}html{scroll-padding-top:86px}
+.tb{display:flex;gap:10px;margin:22px 0 6px}.tb a,.nx{flex:1;text-align:center;border:2px solid #1553cf;border-radius:28px;padding:9px 12px;color:#1553cf;text-decoration:none;font-weight:600}.tb a[aria-current]{background:#1553cf;color:#fff}.nx{display:block;background:#1553cf;color:#fff;margin-top:36px}
+.jp{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:14px}.jp a{color:#1553cf;padding:6px 0}.hb{position:sticky;top:66px;z-index:2;margin:16px 0 0;border:2px solid #1553cf;border-radius:24px;background:#fff;color:#1553cf;font:600 17px "Segoe UI",Tahoma,sans-serif;padding:8px 20px;cursor:pointer}.hb[aria-pressed=true]{background:#1553cf;color:#fff}
+.u{border-top:2px solid #d3deef;padding:22px 0 26px}.u h2{font-size:26px}.u .tb{margin:16px 0 0}@media print{.tb,.jp,.hb,.nx{display:none}}.df{padding:11px 0;border-top:1px solid #d3deef}.dt{font:700 20px/1.35 Cambria,Georgia,serif;color:#1553cf;direction:ltr;text-align:left}.de{direction:ltr;text-align:left}.tx{background:#e9f0fd;color:#0b2f86;border-radius:14px;padding:10px 16px;margin:12px 0}h3 small[dir]{display:block;margin:0;text-align:right}.bl li{width:auto;border-radius:0;padding:7px 0 7px 24px;position:relative;direction:ltr;text-align:left}.bl li::before{content:'';position:absolute;left:3px;top:17px;width:9px;height:9px;border-radius:50%;background:#1553cf}.bl span{display:block}.bl .ar{direction:rtl;text-align:right}.tw{overflow-x:auto}@media(max-width:430px){.w4{min-width:460px}}details{margin-top:44px;border-top:3px solid #1553cf;padding-top:18px}summary{cursor:pointer;font:700 24px/1.4 Cambria,Georgia,serif;color:#0b2f86}@media print{.df,li{break-inside:avoid}}h3[id^=t]{scroll-margin-top:36px}pre{direction:ltr;text-align:left;margin:10px 0 0;overflow-x:auto;font:14px/1.55 Consolas,"Courier New",monospace;tab-size:2}.cd{border:1px solid #d3deef;border-radius:10px;padding:12px 14px;color:#111;background:#fff}.cd b{color:#1553cf;font-weight:700}.cd i{color:#1d6b3a;font-style:normal}.cd s{color:#5b6472;text-decoration:none}.ou{background:#0b2f86;color:#fff;border-radius:10px;padding:10px 14px}.er{background:#fff;color:#b3261e;border:1px solid #b3261e;border-radius:10px;padding:10px 14px;white-space:pre-wrap;overflow-wrap:anywhere}.lb{direction:ltr;text-align:left;font-size:15px;color:#565d6b;margin-top:8px}.lb+pre{margin-top:2px}figure{margin:14px 0 0;direction:ltr;text-align:left}figure img{display:block;max-width:100%;height:auto;border:1px solid #d3deef;border-radius:8px}figcaption{font-size:15px;color:#565d6b}.tg{display:inline-block;font:600 14px "Segoe UI",sans-serif;color:#fff;background:#0b2f86;border-radius:12px;padding:1px 10px;margin-left:8px}.hide ol>li:not(.on) .z{visibility:hidden}.tx{overflow-wrap:break-word}@media(max-width:430px){pre{font-size:12px}.cd,.ou{padding:9px 8px}ol>li pre{margin-left:-30px}ol>li{padding-left:30px}}@media print{pre{white-space:pre-wrap}.cd{break-inside:avoid}}</style></head><body><nav aria-label="المحاضرات"><div><a class="h" href="../">الرئيسية</a><a href="../1/" aria-label="محاضرة 1">1</a><a href="../2/" aria-label="محاضرة 2">2</a><a href="../3/" class=on aria-label="محاضرة 3">3</a><a href="../4/" aria-label="محاضرة 4">4</a><a href="../5/" aria-label="محاضرة 5">5</a><a href="../6/" aria-label="محاضرة 6">6</a></div></nav><main><h2><span>3</span><span>الـ <bdi dir="ltr">Abstraction</bdi> والـ <bdi dir="ltr">static</bdi><small lang="en" dir="ltr">Abstract classes, static fields and methods</small></span></h2><div class="tb"><a href="./" aria-current=page>الملخص</a><a href="./questions/">حل الأسئلة (25)</a></div><div class="jp"><a href="#s1">الـ <bdi dir="ltr">Abstraction</bdi></a><a href="#s2">الـ <bdi dir="ltr">Abstract class</bdi></a><a href="#s3">الـ <bdi dir="ltr">Constructor</bdi> في الـ <bdi dir="ltr">abstract</bdi></a><a href="#s4">مثال البنك</a><a href="#s5">الـ <bdi dir="ltr">static</bdi></a><a href="#s6">الـ <bdi dir="ltr">Static block</bdi></a></div><h3 id="s1">الـ <bdi dir="ltr">Abstraction</bdi><small lang="en" dir="ltr">Abstraction</small></h3><div class="df"><p class="dt">Abstraction</p><p class="de" lang="en">Hiding internal details and showing functionality.</p><p class="ar">بتعرف بيعمل إيه، مش بيعمله إزاي.</p></div><p class="tx">أمثلة المحاضرة: مكالمة التليفون، وفرامل الموتوسيكل. بتدوس فرامل فيقف، وكل شركة بتعمل الفرامل بطريقتها.</p><h4 dir="ltr">Types and ways</h4><ul class="bl"><li><span lang="en">Types: Data abstraction, Control abstraction.</span><span class="ar">النوعين.</span></li><li><span lang="en">Ways to achieve it: abstract class, interface.</span><span class="ar">الطريقتين. الـ <bdi dir="ltr">interface</bdi> في محاضرة <bdi dir="ltr">4</bdi>.</span></li></ul><p class="tx">متلخبطش: الـ <bdi dir="ltr">Encapsulation</bdi> بتخبي البيانات (<bdi dir="ltr">private</bdi>)، والـ <bdi dir="ltr">Abstraction</bdi> بتخبي التفاصيل (<bdi dir="ltr">abstract</bdi>).</p><h3 id="s2">الـ <bdi dir="ltr">Abstract class</bdi><small lang="en" dir="ltr">Abstract class and method</small></h3><div class="df"><p class="dt">Abstract class</p><p class="de" lang="en">A class declared with the abstract keyword. It can have abstract and non-abstract methods.</p><p class="ar">مخطط، ناقص حتت الأولاد هيكملوها.</p></div><div class="df"><p class="dt">Abstract method</p><p class="de" lang="en">A method without a body: abstract void run();</p><p class="ar">سطر واحد وبينتهي بـ ; من غير أقواس.</p></div><div class="df"><p class="dt">Concrete class</p><p class="de" lang="en">A class that has an implementation for all of its methods.</p><p class="ar"><bdi dir="ltr">class</bdi> كامل.</p></div><h4 dir="ltr">Rules for abstract class</h4><ul class="bl"><li><span lang="en">It must be declared with the abstract keyword.</span></li><li><span lang="en">It can have abstract and non-abstract methods.</span><span class="ar">وممكن ميبقاش فيه ولا <bdi dir="ltr">abstract method</bdi>.</span></li><li><span lang="en">It cannot be instantiated.</span><span class="ar">ممنوع <bdi dir="ltr">new</bdi> منه.</span></li><li><span lang="en">It can have final methods, so the subclass cannot change them.</span></li><li><span lang="en">It can have constructors and static methods.</span></li></ul><h4 dir="ltr">Example</h4><pre class="cd" tabindex="0"><code><b>abstract</b> <b>class</b> MotorBike {
+  <b>abstract</b> <b>void</b> brake();
+}
+<b>class</b> SportsBike <b>extends</b> MotorBike {
+  <b>void</b> brake() {
+    System.out.println(<i>"SportsBike Brake"</i>);
+  }
+}
+<b>class</b> MountainBike <b>extends</b> MotorBike {
+  <b>void</b> brake() {
+    System.out.println(<i>"MountainBike Brake"</i>);
+  }
+}
+<s>// inside main</s>
+MountainBike m1 = <b>new</b> MountainBike();
+m1.brake();
+MotorBike s1 = <b>new</b> SportsBike();
+s1.brake();</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">MountainBike Brake
+SportsBike Brake</pre><p class="tx">السطر التاني من آخر الكود <bdi dir="ltr">upcasting</bdi>: النوع <bdi dir="ltr">abstract</bdi>، بس الـ <bdi dir="ltr">object</bdi> من الابن.</p><h4 dir="ltr">No object from an abstract class</h4><pre class="cd" tabindex="0"><code><b>abstract</b> <b>class</b> Bike {
+  <b>abstract</b> <b>void</b> run();
+}
+<s>// inside main</s>
+Bike b = <b>new</b> Bike();</code></pre><p class="lb">Compile error</p><pre class="er">error: Bike is abstract; cannot be instantiated</pre><h4 dir="ltr">The child must implement it</h4><pre class="cd" tabindex="0"><code><b>abstract</b> <b>class</b> Bike {
+  <b>abstract</b> <b>void</b> run();
+}
+<b>class</b> Honda <b>extends</b> Bike { }</code></pre><p class="lb">Compile error</p><pre class="er">error: Honda is not abstract and does not override abstract method run() in Bike</pre><p class="tx">يا تكتب <bdi dir="ltr">run()</bdi>، يا تخلي <bdi dir="ltr">Honda</bdi> نفسه <bdi dir="ltr">abstract</bdi>.</p><p class="tx">في صفحة <bdi dir="ltr">6</bdi> مكتوب <bdi dir="ltr">void abstract testMethod();</bdi> والترتيب ده مبيشتغلش. الصح: <bdi dir="ltr">abstract void testMethod();</bdi></p><h3 id="s3">الـ <bdi dir="ltr">Constructor</bdi> في الـ <bdi dir="ltr">abstract</bdi><small lang="en" dir="ltr">Constructor of an abstract class</small></h3><p class="tx">مينفعش تعمل منه <bdi dir="ltr">object</bdi>، بس الـ <bdi dir="ltr">constructor</bdi> بتاعه بيشتغل لما تعمل <bdi dir="ltr">object</bdi> من الابن.</p><h4 dir="ltr">Constructor order</h4><pre class="cd" tabindex="0"><code><b>abstract</b> <b>class</b> Base {
+  Base() {
+    System.out.println(<i>"Base Constructor Called"</i>);
+  }
+  <b>abstract</b> <b>void</b> fun();
+}
+<b>class</b> Derived <b>extends</b> Base {
+  Derived() {
+    System.out.println(<i>"Derived Constructor Called"</i>);
+  }
+  <b>void</b> fun() {
+    System.out.println(<i>"Derived fun() called"</i>);
+  }
+}
+<s>// inside main</s>
+Derived d = <b>new</b> Derived();
+d.fun();</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">Base Constructor Called
+Derived Constructor Called
+Derived fun() called</pre><h3 id="s4">مثال البنك<small lang="en" dir="ltr">Bank account example</small></h3><h4 dir="ltr">Everything in one class</h4><pre class="cd" tabindex="0"><code><b>abstract</b> <b>class</b> BankAccount {
+  BankAccount() {
+    System.out.println(<i>"abstract class"</i>);
+  }
+  <b>abstract</b> <b>void</b> withdraw();
+  <b>static</b> <b>void</b> details() {
+    System.out.println(<i>"basic information"</i>);
+  }
+  <b>int</b> getId(<b>int</b> id) { <b>return</b> id; }
+  <b>final</b> <b>void</b> delete() {
+    System.out.println(<i>"final method"</i>);
+  }
+}
+<b>class</b> Saving <b>extends</b> BankAccount {
+  <b>void</b> withdraw() {
+    System.out.println(<i>"withdraw for saving"</i>);
+  }
+}
+<s>// inside main</s>
+Saving c = <b>new</b> Saving();
+c.withdraw();
+System.out.println(c.getId(345));
+c.delete();
+BankAccount.details();</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">abstract class
+withdraw for saving
+345
+final method
+basic information</pre><p class="tx">فيه كل الأنواع: <bdi dir="ltr">constructor</bdi> و <bdi dir="ltr">abstract</bdi> و <bdi dir="ltr">static</bdi> و <bdi dir="ltr">non-abstract</bdi> و <bdi dir="ltr">final</bdi>. الابن ينادي <bdi dir="ltr">delete()</bdi> عادي، بس ميقدرش يعملها <bdi dir="ltr">override</bdi>.</p><h3 id="s5">الـ <bdi dir="ltr">static</bdi><small lang="en" dir="ltr">Static keyword</small></h3><div class="df"><p class="dt">static</p><p class="de" lang="en">Used mainly for memory management. It belongs to the class, not to the instance.</p><p class="ar">ملك الـ <bdi dir="ltr">class</bdi> كله، مش <bdi dir="ltr">object</bdi> واحد.</p></div><h4 dir="ltr">static can be</h4><ul class="bl"><li><span lang="en">Variable (class variable)</span></li><li><span lang="en">Method (class method)</span></li><li><span lang="en">Block</span></li><li><span lang="en">Nested class</span></li></ul><div class="df"><p class="dt">Static variable</p><p class="de" lang="en">Gets memory only once, at the time of class loading. It saves memory.</p><p class="ar">زي اسم الكلية: واحد لكل الطلبة، فمش هنكرره.</p></div><h4 dir="ltr">Static variable and method</h4><pre class="cd" tabindex="0"><code><b>class</b> Student {
+  String name;
+  <b>static</b> String college = <i>"IT"</i>;
+  Student(String name) { <b>this</b>.name = name; }
+  <b>static</b> <b>void</b> changeCollege() {
+    college = <i>"BBDIT"</i>;
+  }
+}
+<s>// inside main</s>
+Student s1 = <b>new</b> Student(<i>"ali"</i>);
+Student s2 = <b>new</b> Student(<i>"mona"</i>);
+System.out.println(s1.name + <i>" "</i> + Student.college);
+Student.changeCollege();
+System.out.println(s1.name + <i>" "</i> + Student.college);
+System.out.println(s2.name + <i>" "</i> + Student.college);</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">ali IT
+ali BBDIT
+mona BBDIT</pre><p class="tx">غيّرناه مرة واحدة، فاتغير عند الكل.</p><h4 dir="ltr">Instance vs static methods</h4><div class="tw"><table dir="ltr"><tr><th>Instance methods</th><th>Static methods</th></tr><tr><td>Require an object</td><td>Do not require an object</td></tr><tr><td>Access all attributes</td><td>Access only static attributes</td></tr><tr><td>Object.method()</td><td>ClassName.method()</td></tr></table></div><h4 dir="ltr">Non-static method by class name</h4><pre class="cd" tabindex="0"><code><b>class</b> St {
+  <b>static</b> String college = <i>"it"</i>;
+  <b>void</b> display() { college = <i>"mecha"</i>; }
+}
+<s>// inside main</s>
+St.display();</code></pre><p class="lb">Compile error</p><pre class="er">error: non-static method display() cannot be referenced from a static context</pre><p class="tx">الحل: يا تخليها <bdi dir="ltr">static</bdi>، يا تعمل <bdi dir="ltr">object</bdi> الأول.</p><h3 id="s6">الـ <bdi dir="ltr">Static block</bdi><small lang="en" dir="ltr">Static block</small></h3><div class="df"><p class="dt">Static block</p><p class="de" lang="en">Initializes the static data. It is executed before the main method, at class loading.</p><p class="ar">أول حاجة بتشتغل، ومرة واحدة بس.</p></div><h4 dir="ltr">Order of execution</h4><pre class="cd" tabindex="0"><code><b>public</b> <b>class</b> Main {
+  <b>static</b> {
+    System.out.println(<i>"static block is invoked"</i>);
+  }
+  Main() {
+    System.out.println(<i>"constructor"</i>);
+  }
+  <b>public</b> <b>static</b> <b>void</b> main(String[] args) {
+    System.out.println(<i>"main"</i>);
+    <b>new</b> Main();
+    <b>new</b> Main();
+  }
+}</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">static block is invoked
+main
+constructor
+constructor</pre><p class="tx">للحفظ: <bdi dir="ltr">static block</bdi>، ثم <bdi dir="ltr">main</bdi>، ثم <bdi dir="ltr">constructor</bdi> مع كل <bdi dir="ltr">object</bdi>.</p><details><summary>مراجعة سريعة</summary><dl><div><dt>Abstraction</dt><dd lang="en">Hide details, show functionality.</dd></div><div><dt>Abstract method</dt><dd lang="en">No body.</dd></div><div><dt>Abstract class</dt><dd lang="en">No object from it. Can have constructor, static, final and normal methods.</dd></div><div><dt>Concrete class</dt><dd lang="en">All methods are implemented.</dd></div><div><dt>static variable</dt><dd lang="en">One copy shared by all objects.</dd></div><div><dt>static method</dt><dd lang="en">Called by class name, uses static data only.</dd></div><div><dt>Order</dt><dd lang="en">static block → main → constructor.</dd></div></dl></details><a class="nx" href="questions/">حل أسئلة المحاضرة</a></main></body></html>

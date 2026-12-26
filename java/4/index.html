@@ -1,0 +1,162 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="icon" href="data:,"><title>Java 2، محاضرة 4: ملخص</title><style>*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px}body{margin:0;background:#fff;color:#111;font:18px/1.6 "Segoe UI",Tahoma,Arial,sans-serif}main{max-width:820px;margin:auto;padding:26px 18px 60px}p,dl,dd,ul,ol{margin:0;padding:0}
+h1,h2,h3,h4{font-family:Cambria,"Noto Serif",Georgia,serif;margin:0;line-height:1.3}h1{font-size:clamp(34px,8vw,48px);text-align:right}.i{margin-top:8px;color:#0b2f86;max-width:40em}
+nav{position:sticky;top:0;background:#fff;border-bottom:2px solid #d3deef;z-index:3}nav div{max-width:820px;margin:auto;padding:10px 18px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}nav a{width:42px;height:42px;border:2px solid #1553cf;border-radius:50%;display:grid;place-items:center;text-decoration:none;color:#1553cf;font:700 18px Consolas,monospace}nav a:hover{background:#e9f0fd}nav button{height:42px;margin-inline-start:auto;border:2px solid #1553cf;border-radius:22px;background:#fff;color:#1553cf;font:600 16px "Segoe UI",Tahoma,sans-serif;padding:0 16px;cursor:pointer}nav button[aria-pressed=true]{background:#1553cf;color:#fff}:focus-visible{outline:3px solid #ffb020;outline-offset:2px}
+section{margin-top:44px;border-top:3px solid #1553cf;padding-top:22px}h2{display:flex;gap:16px;font-size:30px}h2>span:first-child{color:#1553cf;font:400 44px/1 Consolas,monospace}h2 small{display:block;font:16px/1.5 "Segoe UI",sans-serif;color:#565d6b;text-align:right}
+h3{font-size:24px;margin:34px 0 8px;color:#0b2f86}h3 small{font:16px "Segoe UI",sans-serif;color:#565d6b;margin-inline-start:10px}h4{font-size:20px;margin:24px 0 8px}h4[dir]{text-align:left}
+dl>div{border-top:1px solid #d3deef;padding:9px 0}dt{font:700 20px/1.35 Cambria,Georgia,serif;color:#1553cf;direction:ltr;text-align:left}dd[lang]{direction:ltr;text-align:left}.ar,.w{color:#0b2f86;font-size:17px}
+.f{direction:ltr;text-align:left;white-space:pre-wrap;font:700 17px/1.5 Consolas,monospace;background:#e9f0fd;color:#0b2f86;border-radius:10px;padding:8px 14px;margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:16px;text-align:left}th,td{border-bottom:1px solid #d3deef;padding:8px 10px 8px 0;vertical-align:top;overflow-wrap:break-word}th{color:#1553cf}@media(max-width:430px){table{font-size:15px}th,td{padding-right:7px}}
+.n{color:#565d6b;font-size:16px}ol{counter-reset:q;list-style:none}ol>li{counter-increment:q;border-top:1px solid #d3deef;padding:12px 0 12px 44px;position:relative;break-inside:avoid;direction:ltr;text-align:left}ol>li::before{content:counter(q);position:absolute;left:0;top:12px;font:700 18px/1.6 Consolas,monospace;color:#1553cf}
+.q{font-weight:600}.a{white-space:pre-line;margin-top:4px;color:#0b2f86}.a b{color:#1553cf}.w{direction:rtl;text-align:right;margin-top:4px}ul{list-style:none;margin-top:6px}ul li{padding:3px 10px;border-radius:10px;width:fit-content;max-width:100%}ul i{font:700 16px Consolas,monospace;margin-right:10px;color:#565d6b}ul .ok{background:#1553cf;color:#fff;font-weight:600}ul .ok i{color:#fff}
+.hide ol>li{cursor:pointer}.hide ol>li:not(.on) :is(.a,.w){visibility:hidden}.hide ol>li:not(.on) .ok,.hide ol>li:not(.on) .ok i{background:none;color:inherit;font-weight:400}.hide ol>li:not(.on) .ok i{color:#565d6b;font-weight:700}
+@media print{nav{display:none}body{font-size:11.5pt}main{max-width:none;padding:0}section{break-before:page;margin:0}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}dl>div,tr{break-inside:avoid}h3,h4{break-after:avoid}}h3[id^=t]{scroll-margin-top:36px}.nav2{gap:6px}nav a.on{background:#1553cf;color:#fff}nav a.h{width:auto;padding:0 12px;border-radius:22px;font:600 16px "Segoe UI",Tahoma,sans-serif}@media(max-width:430px){nav a{width:36px;height:40px}nav div{gap:6px;padding:10px 14px}nav a.h{padding:0 9px}}section{border:0;margin-top:0;padding-top:0}html{scroll-padding-top:86px}
+.tb{display:flex;gap:10px;margin:22px 0 6px}.tb a,.nx{flex:1;text-align:center;border:2px solid #1553cf;border-radius:28px;padding:9px 12px;color:#1553cf;text-decoration:none;font-weight:600}.tb a[aria-current]{background:#1553cf;color:#fff}.nx{display:block;background:#1553cf;color:#fff;margin-top:36px}
+.jp{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:14px}.jp a{color:#1553cf;padding:6px 0}.hb{position:sticky;top:66px;z-index:2;margin:16px 0 0;border:2px solid #1553cf;border-radius:24px;background:#fff;color:#1553cf;font:600 17px "Segoe UI",Tahoma,sans-serif;padding:8px 20px;cursor:pointer}.hb[aria-pressed=true]{background:#1553cf;color:#fff}
+.u{border-top:2px solid #d3deef;padding:22px 0 26px}.u h2{font-size:26px}.u .tb{margin:16px 0 0}@media print{.tb,.jp,.hb,.nx{display:none}}.df{padding:11px 0;border-top:1px solid #d3deef}.dt{font:700 20px/1.35 Cambria,Georgia,serif;color:#1553cf;direction:ltr;text-align:left}.de{direction:ltr;text-align:left}.tx{background:#e9f0fd;color:#0b2f86;border-radius:14px;padding:10px 16px;margin:12px 0}h3 small[dir]{display:block;margin:0;text-align:right}.bl li{width:auto;border-radius:0;padding:7px 0 7px 24px;position:relative;direction:ltr;text-align:left}.bl li::before{content:'';position:absolute;left:3px;top:17px;width:9px;height:9px;border-radius:50%;background:#1553cf}.bl span{display:block}.bl .ar{direction:rtl;text-align:right}.tw{overflow-x:auto}@media(max-width:430px){.w4{min-width:460px}}details{margin-top:44px;border-top:3px solid #1553cf;padding-top:18px}summary{cursor:pointer;font:700 24px/1.4 Cambria,Georgia,serif;color:#0b2f86}@media print{.df,li{break-inside:avoid}}h3[id^=t]{scroll-margin-top:36px}pre{direction:ltr;text-align:left;margin:10px 0 0;overflow-x:auto;font:14px/1.55 Consolas,"Courier New",monospace;tab-size:2}.cd{border:1px solid #d3deef;border-radius:10px;padding:12px 14px;color:#111;background:#fff}.cd b{color:#1553cf;font-weight:700}.cd i{color:#1d6b3a;font-style:normal}.cd s{color:#5b6472;text-decoration:none}.ou{background:#0b2f86;color:#fff;border-radius:10px;padding:10px 14px}.er{background:#fff;color:#b3261e;border:1px solid #b3261e;border-radius:10px;padding:10px 14px;white-space:pre-wrap;overflow-wrap:anywhere}.lb{direction:ltr;text-align:left;font-size:15px;color:#565d6b;margin-top:8px}.lb+pre{margin-top:2px}figure{margin:14px 0 0;direction:ltr;text-align:left}figure img{display:block;max-width:100%;height:auto;border:1px solid #d3deef;border-radius:8px}figcaption{font-size:15px;color:#565d6b}.tg{display:inline-block;font:600 14px "Segoe UI",sans-serif;color:#fff;background:#0b2f86;border-radius:12px;padding:1px 10px;margin-left:8px}.hide ol>li:not(.on) .z{visibility:hidden}.tx{overflow-wrap:break-word}@media(max-width:430px){pre{font-size:12px}.cd,.ou{padding:9px 8px}ol>li pre{margin-left:-30px}ol>li{padding-left:30px}}@media print{pre{white-space:pre-wrap}.cd{break-inside:avoid}}</style></head><body><nav aria-label="المحاضرات"><div><a class="h" href="../">الرئيسية</a><a href="../1/" aria-label="محاضرة 1">1</a><a href="../2/" aria-label="محاضرة 2">2</a><a href="../3/" aria-label="محاضرة 3">3</a><a href="../4/" class=on aria-label="محاضرة 4">4</a><a href="../5/" aria-label="محاضرة 5">5</a><a href="../6/" aria-label="محاضرة 6">6</a></div></nav><main><h2><span>4</span><span>الـ <bdi dir="ltr">Interface</bdi> والـ <bdi dir="ltr">ArrayList</bdi><small lang="en" dir="ltr">Casting, interface, enum, inner class, generics, ArrayList</small></span></h2><div class="tb"><a href="./" aria-current=page>الملخص</a><a href="./questions/">حل الأسئلة (26)</a></div><div class="jp"><a href="#s1">الـ <bdi dir="ltr">Upcasting</bdi> والـ <bdi dir="ltr">Downcasting</bdi></a><a href="#s2">الـ <bdi dir="ltr">Interface</bdi></a><a href="#s3">الـ <bdi dir="ltr">Enum</bdi></a><a href="#s4">الـ <bdi dir="ltr">Inner class</bdi></a><a href="#s5">الـ <bdi dir="ltr">Generic class</bdi></a><a href="#s6">الـ <bdi dir="ltr">ArrayList</bdi></a><a href="#s7">أدوات الـ <bdi dir="ltr">ArrayList</bdi></a></div><h3 id="s1">الـ <bdi dir="ltr">Upcasting</bdi> والـ <bdi dir="ltr">Downcasting</bdi><small lang="en" dir="ltr">Upcasting and downcasting</small></h3><div class="df"><p class="dt">Typecasting</p><p class="de" lang="en">Converting one data type to another. Objects can also be typecasted.</p><p class="ar">تحويل من نوع لنوع.</p></div><div class="df"><p class="dt">Upcasting</p><p class="de" lang="en">A child object is typecasted to a parent class object. Also called Generalization and Widening.</p><p class="ar">طالع لفوق: من ابن لأب. بيحصل لوحده.</p></div><div class="df"><p class="dt">Downcasting</p><p class="de" lang="en">Converting a reference of a parent class into a reference of its child class.</p><p class="ar">نازل لتحت: من أب لابن. لازم تكتب (<bdi dir="ltr">Child</bdi>).</p></div><h4 dir="ltr">Both of them</h4><pre class="cd" tabindex="0"><code><b>class</b> Parent {
+  <b>void</b> print() {
+    System.out.println(<i>"method of parent class"</i>);
+  }
+}
+<b>class</b> Child <b>extends</b> Parent {
+  <b>void</b> print() {
+    System.out.println(<i>"method of child class"</i>);
+  }
+  <b>void</b> childData() {
+    System.out.println(<i>"method of downcasting"</i>);
+  }
+}
+<s>// inside main</s>
+Parent ob = <b>new</b> Child();  <s>// upcasting</s>
+ob.print();
+Child c = (Child) ob;  <s>// downcasting</s>
+c.childData();</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">method of child class
+method of downcasting</pre><p class="tx">عملنا <bdi dir="ltr">downcasting</bdi> عشان نوصل لـ <bdi dir="ltr">childData()</bdi> اللي الأب ميعرفهاش.</p><h4 dir="ltr">Which one is allowed?</h4><div class="tw"><table dir="ltr"><tr><th>Code</th><th>Result</th></tr><tr><td>Parent p = new Child();</td><td>Upcasting</td></tr><tr><td>Child c = (Child) p;</td><td>Downcasting, allowed because p refers to a child</td></tr><tr><td>Child c = new Parent();</td><td>Compile time error</td></tr></table></div><h4 dir="ltr">The wrong way</h4><pre class="cd" tabindex="0"><code><b>class</b> Parent { }
+<b>class</b> Child <b>extends</b> Parent { }
+<s>// inside main</s>
+Child c = <b>new</b> Parent();</code></pre><p class="lb">Compile error</p><pre class="er">error: incompatible types: Parent cannot be converted to Child</pre><p class="tx">كل ابن أب، بس مش كل أب ابن.</p><h4 dir="ltr">Parent reference sees parent members only</h4><pre class="cd" tabindex="0"><code><b>class</b> Parent { <b>int</b> x = 10; }
+<b>class</b> Child <b>extends</b> Parent { <b>int</b> y = 20; }
+<s>// inside main</s>
+Parent obj = <b>new</b> Child();
+System.out.println(obj.x);  <s>// allowed: 10</s>
+System.out.println(obj.y);</code></pre><p class="lb">Compile error</p><pre class="er">error: cannot find symbol</pre><p class="tx">الـ <bdi dir="ltr">y</bdi> معرّفة عند الابن بس.</p><h3 id="s2">الـ <bdi dir="ltr">Interface</bdi><small lang="en" dir="ltr">Interface</small></h3><div class="df"><p class="dt">Interface</p><p class="de" lang="en">A blueprint of a class. It has static constants and abstract methods.</p><p class="ar">عقد: اللي يوقّع عليه لازم ينفذ كل اللي فيه.</p></div><h4 dir="ltr">Why interface?</h4><ul class="bl"><li><span lang="en">To achieve abstraction.</span></li><li><span lang="en">To achieve multiple inheritance.</span><span class="ar">الـ <bdi dir="ltr">class</bdi> بيعمل <bdi dir="ltr">extends</bdi> لواحد بس، لكن <bdi dir="ltr">implements</bdi> لكذا واحد.</span></li></ul><h4 dir="ltr">Multiple interfaces and a constant</h4><pre class="cd" tabindex="0"><code><b>interface</b> Vehicle {
+  <b>int</b> MAX_SPEED = 120;  <s>// public static final</s>
+  <b>void</b> start();  <s>// public abstract</s>
+}
+<b>interface</b> Horn {
+  <b>void</b> beep();
+}
+<b>class</b> Car <b>implements</b> Vehicle, Horn {
+  <b>public</b> <b>void</b> start() {
+    System.out.println(<i>"Max speed: "</i> + MAX_SPEED);
+  }
+  <b>public</b> <b>void</b> beep() {
+    System.out.println(<i>"beep"</i>);
+  }
+}
+<s>// inside main</s>
+Car car = <b>new</b> Car();
+car.start();
+car.beep();
+System.out.println(Vehicle.MAX_SPEED);</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">Max speed: 120
+beep
+120</pre><p class="tx">المتغير جوه الـ <bdi dir="ltr">interface</bdi> بيبقى <bdi dir="ltr">public static final</bdi> لوحده، فبتناديه باسم الـ <bdi dir="ltr">interface</bdi>.</p><h4 dir="ltr">The constant cannot change</h4><pre class="cd" tabindex="0"><code><b>interface</b> Vehicle {
+  <b>int</b> MAX_SPEED = 120;
+}
+<s>// inside main</s>
+Vehicle.MAX_SPEED = 150;</code></pre><p class="lb">Compile error</p><pre class="er">error: cannot assign a value to</pre><h4 dir="ltr">Forgetting public</h4><pre class="cd" tabindex="0"><code><b>interface</b> Animal {
+  <b>void</b> sleep();
+}
+<b>class</b> Pig <b>implements</b> Animal {
+  <b>void</b> sleep() { }
+}</code></pre><p class="lb">Compile error</p><pre class="er">error: attempting to assign weaker access privileges; was public</pre><p class="tx"><bdi dir="ltr">method</bdi> الـ <bdi dir="ltr">interface</bdi> دايمًا <bdi dir="ltr">public</bdi>، فلازم تكتب <bdi dir="ltr">public</bdi> وانت بتنفذها.</p><h4 dir="ltr">Abstract class vs interface</h4><div class="tw"><table dir="ltr"><tr><th>Abstract class</th><th>Interface</th></tr><tr><td>Abstract and non-abstract methods</td><td>Only abstract methods</td></tr><tr><td>No multiple inheritance</td><td>Supports multiple inheritance</td></tr><tr><td>final, non-final, static, non-static variables</td><td>Only static and final variables</td></tr><tr><td>Keyword: abstract</td><td>Keyword: interface</td></tr><tr><td>Used with extends</td><td>Used with implements</td></tr></table></div><p class="tx">من <bdi dir="ltr">Java 8</bdi> الـ <bdi dir="ltr">interface</bdi> بقى ينفع يبقى فيه <bdi dir="ltr">default</bdi> و <bdi dir="ltr">static methods</bdi> لها <bdi dir="ltr">body</bdi>. بس إجابة المحاضرة: <bdi dir="ltr">only abstract methods</bdi>.</p><h3 id="s3">الـ <bdi dir="ltr">Enum</bdi><small lang="en" dir="ltr">Enumerations</small></h3><div class="df"><p class="dt">Enum</p><p class="de" lang="en">A special "class" that represents a group of constants (unchangeable variables).</p><p class="ar">قايمة اختيارات ثابتة، زي أيام الأسبوع.</p></div><p class="tx">بتكتب <bdi dir="ltr">enum</bdi> بدل <bdi dir="ltr">class</bdi>، وبتفصل القيم بـ <bdi dir="ltr">comma</bdi>. وممكن يتكتب جوه <bdi dir="ltr">class</bdi>.</p><h4 dir="ltr">Enum with switch and loop</h4><pre class="cd" tabindex="0"><code><b>enum</b> Level { LOW, MEDIUM, HIGH }
+<s>// inside main</s>
+Level myVar = Level.MEDIUM;
+<b>switch</b> (myVar) {
+  <b>case</b> LOW:
+    System.out.println(<i>"Low level"</i>);
+    <b>break</b>;
+  <b>case</b> MEDIUM:
+    System.out.println(<i>"Medium level"</i>);
+    <b>break</b>;
+  <b>case</b> HIGH:
+    System.out.println(<i>"High level"</i>);
+    <b>break</b>;
+}
+<b>for</b> (Level v : Level.values())
+  System.out.println(v);</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">Medium level
+LOW
+MEDIUM
+HIGH</pre><p class="tx">الـ <bdi dir="ltr">values()</bdi> بترجع <bdi dir="ltr">array</bdi> فيها كل القيم. وجوه الـ <bdi dir="ltr">case</bdi> بنكتب <bdi dir="ltr">MEDIUM</bdi> بس، من غير <bdi dir="ltr">Level</bdi>.</p><h3 id="s4">الـ <bdi dir="ltr">Inner class</bdi><small lang="en" dir="ltr">Inner classes</small></h3><div class="df"><p class="dt">Inner class (nested class)</p><p class="de" lang="en">A class which is declared inside a class or interface.</p><p class="ar">الموتور جوه العربية.</p></div><h4 dir="ltr">3 advantages</h4><ul class="bl"><li><span lang="en">It can access all the members of the outer class, including private.</span></li><li><span lang="en">More readable and maintainable code.</span><span class="ar">كله في مكان واحد.</span></li><li><span lang="en">Code optimization: less code to write.</span></li></ul><h4 dir="ltr">Engine inside Car</h4><pre class="cd" tabindex="0"><code><b>class</b> Car {
+  <b>private</b> String brand = <i>"Toyota"</i>;
+  <b>class</b> Engine {
+    <b>void</b> start() {
+      System.out.println(brand + <i>" is starting..."</i>);
+    }
+  }
+}
+<s>// inside main</s>
+Car car = <b>new</b> Car();
+Car.Engine engine = car.<b>new</b> Engine();
+engine.start();</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">Toyota is starting...</pre><p class="tx">لازم <bdi dir="ltr">object</bdi> من الخارجي الأول، وبعدها <bdi dir="ltr">car.new Engine()</bdi>.</p><h3 id="s5">الـ <bdi dir="ltr">Generic class</bdi><small lang="en" dir="ltr">Generic class</small></h3><div class="df"><p class="dt">Generic class</p><p class="de" lang="en">A class that can work with different data types without writing a separate class for each type. We use &lt;T&gt;.</p><p class="ar">علبة فاضية، وانت بتحدد هتحط فيها إيه.</p></div><h4 dir="ltr">Box&lt;T&gt;</h4><pre class="cd" tabindex="0"><code><b>class</b> Box&lt;T&gt; {
+  T value;
+  <b>void</b> setValue(T value) { <b>this</b>.value = value; }
+  T getValue() { <b>return</b> value; }
+}
+<s>// inside main</s>
+Box&lt;Integer&gt; b1 = <b>new</b> Box&lt;&gt;();
+b1.setValue(100);
+System.out.println(b1.getValue());
+Box&lt;String&gt; b2 = <b>new</b> Box&lt;&gt;();
+b2.setValue(<i>"Hello Java"</i>);
+System.out.println(b2.getValue());</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">100
+Hello Java</pre><h3 id="s6">الـ <bdi dir="ltr">ArrayList</bdi><small lang="en" dir="ltr">ArrayList basics</small></h3><div class="df"><p class="dt">ArrayList</p><p class="de" lang="en">A resizable (dynamic) array in the java.util package. It is part of the Java collection framework.</p><p class="ar"><bdi dir="ltr">array</bdi> بتكبر وتصغر لوحدها.</p></div><h4 dir="ltr">Array vs ArrayList</h4><div class="tw"><table dir="ltr"><tr><th>Array</th><th>ArrayList</th></tr><tr><td>Fixed size</td><td>No size limit</td></tr><tr><td>Cannot add or remove elements</td><td>Add or remove anytime</td></tr><tr><td>May waste memory</td><td>Grows as needed</td></tr><tr><td>Any type</td><td>Objects only</td></tr></table></div><h4 dir="ltr">Wrapper classes</h4><div class="tw"><table dir="ltr"><tr><th>Primitive</th><th>Use</th></tr><tr><td>int</td><td>Integer</td></tr><tr><td>float</td><td>Float</td></tr><tr><td>double</td><td>Double</td></tr><tr><td>char</td><td>Character</td></tr><tr><td>boolean</td><td>Boolean</td></tr></table></div><h4 dir="ltr">Primitive types are not allowed</h4><pre class="cd" tabindex="0"><code><s>// inside main</s>
+ArrayList&lt;<b>int</b>&gt; list = <b>new</b> ArrayList&lt;&gt;();</code></pre><p class="lb">Compile error</p><pre class="er">error: unexpected type</pre><p class="tx">الصح: <bdi dir="ltr">ArrayList&lt;Integer&gt;</bdi>.</p><h4 dir="ltr">Add, get, set, remove</h4><pre class="cd" tabindex="0"><code><b>import</b> java.util.ArrayList;
+<s>// inside main</s>
+ArrayList&lt;String&gt; names = <b>new</b> ArrayList&lt;&gt;();
+names.add(<i>"ahmed"</i>);
+names.add(<i>"sara"</i>);
+names.add(<i>"mohamed"</i>);
+System.out.println(names);
+names.add(2, <i>"Adel"</i>);  <s>// insert at index 2</s>
+System.out.println(names);
+names.set(0, <i>"ali"</i>);  <s>// replace</s>
+names.remove(1);  <s>// by index</s>
+names.remove(<i>"mohamed"</i>);  <s>// by value</s>
+System.out.println(names);
+System.out.println(names.get(0) + <i>" "</i> + names.size());
+names.clear();
+System.out.println(names);</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">[ahmed, sara, mohamed]
+[ahmed, sara, Adel, mohamed]
+[ali, Adel]
+ali 2
+[]</pre><p class="tx">الترقيم بيبدأ من <bdi dir="ltr">0</bdi>. ولما تمسح عنصر، كل اللي بعده بيتحرك خطوة لورا.</p><p class="tx">خد بالك: <bdi dir="ltr">add(2, x)</bdi> بتزود وتزق الباقي، لكن <bdi dir="ltr">set(2, x)</bdi> بتستبدل اللي موجود.</p><h3 id="s7">أدوات الـ <bdi dir="ltr">ArrayList</bdi><small lang="en" dir="ltr">Loops, copy and Collections</small></h3><h4 dir="ltr">Print element by element</h4><pre class="cd" tabindex="0"><code><b>import</b> java.util.*;
+<s>// inside main</s>
+ArrayList&lt;String&gt; p = <b>new</b> ArrayList&lt;&gt;();
+p.addAll(Arrays.asList(<i>"maha"</i>, <i>"omer"</i>, <i>"kamal"</i>));
+<b>for</b> (<b>int</b> i = 0; i &lt; p.size(); i++)
+  System.out.println(p.get(i));
+ArrayList&lt;String&gt; copy = <b>new</b> ArrayList&lt;&gt;(p);
+copy.remove(<i>"maha"</i>);
+<b>for</b> (String name : copy)
+  System.out.println(<i>"copy: "</i> + name);
+System.out.println(p.size());</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">maha
+omer
+kamal
+copy: omer
+copy: kamal
+3</pre><p class="tx">مسحنا من النسخة، والأصل فضل <bdi dir="ltr">3</bdi> زي ما هو.</p><h4 dir="ltr">Collections</h4><pre class="cd" tabindex="0"><code><b>import</b> java.util.*;
+<s>// inside main</s>
+ArrayList&lt;Integer&gt; n = <b>new</b> ArrayList&lt;&gt;();
+n.addAll(Arrays.asList(33, 15, 20));
+Collections.reverse(n);
+System.out.println(n);
+Collections.sort(n);
+System.out.println(n);
+Collections.sort(n, Collections.reverseOrder());
+System.out.println(n);
+System.out.println(Collections.min(n));
+System.out.println(Collections.max(n));</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">[20, 15, 33]
+[15, 20, 33]
+[33, 20, 15]
+15
+33</pre><p class="tx">متلخبطش: <bdi dir="ltr">reverse()</bdi> بتقلب الترتيب الموجود من غير ما ترتب. لكن <bdi dir="ltr">reverseOrder()</bdi> مع <bdi dir="ltr">sort</bdi> بترتب من الكبير للصغير.</p><h4 dir="ltr">Methods to memorize</h4><div class="tw"><table dir="ltr"><tr><th>Method</th><th>Job</th></tr><tr><td>add(x)</td><td>Add at the end</td></tr><tr><td>add(i, x)</td><td>Insert at index i</td></tr><tr><td>addAll(list)</td><td>Add a range of elements</td></tr><tr><td>get(i)</td><td>Access an item</td></tr><tr><td>set(i, x)</td><td>Replace an item</td></tr><tr><td>remove(i) / remove(x)</td><td>Remove by index / by value</td></tr><tr><td>clear()</td><td>Remove all</td></tr><tr><td>size()</td><td>Number of elements</td></tr></table></div><details><summary>مراجعة سريعة</summary><dl><div><dt>Upcasting</dt><dd lang="en">Child to parent, automatic.</dd></div><div><dt>Downcasting</dt><dd lang="en">Parent to child, needs (Child).</dd></div><div><dt>Interface</dt><dd lang="en">Abstract methods and constants. implements.</dd></div><div><dt>Enum</dt><dd lang="en">Group of constants. values().</dd></div><div><dt>Inner class</dt><dd lang="en">outer.new Inner()</dd></div><div><dt>Generic class</dt><dd lang="en">&lt;T&gt;</dd></div><div><dt>ArrayList</dt><dd lang="en">Dynamic, objects only, index starts at 0.</dd></div><div><dt>Collections</dt><dd lang="en">sort, reverse, min, max.</dd></div></dl></details><a class="nx" href="questions/">حل أسئلة المحاضرة</a></main></body></html>

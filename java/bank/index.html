@@ -1,0 +1,263 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="icon" href="data:,"><title>Java 2: بنك أسئلة</title><style>*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px}body{margin:0;background:#fff;color:#111;font:18px/1.6 "Segoe UI",Tahoma,Arial,sans-serif}main{max-width:820px;margin:auto;padding:26px 18px 60px}p,dl,dd,ul,ol{margin:0;padding:0}
+h1,h2,h3,h4{font-family:Cambria,"Noto Serif",Georgia,serif;margin:0;line-height:1.3}h1{font-size:clamp(34px,8vw,48px);text-align:right}.i{margin-top:8px;color:#0b2f86;max-width:40em}
+nav{position:sticky;top:0;background:#fff;border-bottom:2px solid #d3deef;z-index:3}nav div{max-width:820px;margin:auto;padding:10px 18px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}nav a{width:42px;height:42px;border:2px solid #1553cf;border-radius:50%;display:grid;place-items:center;text-decoration:none;color:#1553cf;font:700 18px Consolas,monospace}nav a:hover{background:#e9f0fd}nav button{height:42px;margin-inline-start:auto;border:2px solid #1553cf;border-radius:22px;background:#fff;color:#1553cf;font:600 16px "Segoe UI",Tahoma,sans-serif;padding:0 16px;cursor:pointer}nav button[aria-pressed=true]{background:#1553cf;color:#fff}:focus-visible{outline:3px solid #ffb020;outline-offset:2px}
+section{margin-top:44px;border-top:3px solid #1553cf;padding-top:22px}h2{display:flex;gap:16px;font-size:30px}h2>span:first-child{color:#1553cf;font:400 44px/1 Consolas,monospace}h2 small{display:block;font:16px/1.5 "Segoe UI",sans-serif;color:#565d6b;text-align:right}
+h3{font-size:24px;margin:34px 0 8px;color:#0b2f86}h3 small{font:16px "Segoe UI",sans-serif;color:#565d6b;margin-inline-start:10px}h4{font-size:20px;margin:24px 0 8px}h4[dir]{text-align:left}
+dl>div{border-top:1px solid #d3deef;padding:9px 0}dt{font:700 20px/1.35 Cambria,Georgia,serif;color:#1553cf;direction:ltr;text-align:left}dd[lang]{direction:ltr;text-align:left}.ar,.w{color:#0b2f86;font-size:17px}
+.f{direction:ltr;text-align:left;white-space:pre-wrap;font:700 17px/1.5 Consolas,monospace;background:#e9f0fd;color:#0b2f86;border-radius:10px;padding:8px 14px;margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:16px;text-align:left}th,td{border-bottom:1px solid #d3deef;padding:8px 10px 8px 0;vertical-align:top;overflow-wrap:break-word}th{color:#1553cf}@media(max-width:430px){table{font-size:15px}th,td{padding-right:7px}}
+.n{color:#565d6b;font-size:16px}ol{counter-reset:q;list-style:none}ol>li{counter-increment:q;border-top:1px solid #d3deef;padding:12px 0 12px 44px;position:relative;break-inside:avoid;direction:ltr;text-align:left}ol>li::before{content:counter(q);position:absolute;left:0;top:12px;font:700 18px/1.6 Consolas,monospace;color:#1553cf}
+.q{font-weight:600}.a{white-space:pre-line;margin-top:4px;color:#0b2f86}.a b{color:#1553cf}.w{direction:rtl;text-align:right;margin-top:4px}ul{list-style:none;margin-top:6px}ul li{padding:3px 10px;border-radius:10px;width:fit-content;max-width:100%}ul i{font:700 16px Consolas,monospace;margin-right:10px;color:#565d6b}ul .ok{background:#1553cf;color:#fff;font-weight:600}ul .ok i{color:#fff}
+.hide ol>li{cursor:pointer}.hide ol>li:not(.on) :is(.a,.w){visibility:hidden}.hide ol>li:not(.on) .ok,.hide ol>li:not(.on) .ok i{background:none;color:inherit;font-weight:400}.hide ol>li:not(.on) .ok i{color:#565d6b;font-weight:700}
+@media print{nav{display:none}body{font-size:11.5pt}main{max-width:none;padding:0}section{break-before:page;margin:0}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}dl>div,tr{break-inside:avoid}h3,h4{break-after:avoid}}h3[id^=t]{scroll-margin-top:36px}.nav2{gap:6px}nav a.on{background:#1553cf;color:#fff}nav a.h{width:auto;padding:0 12px;border-radius:22px;font:600 16px "Segoe UI",Tahoma,sans-serif}@media(max-width:430px){nav a{width:36px;height:40px}nav div{gap:6px;padding:10px 14px}nav a.h{padding:0 9px}}section{border:0;margin-top:0;padding-top:0}html{scroll-padding-top:86px}
+.tb{display:flex;gap:10px;margin:22px 0 6px}.tb a,.nx{flex:1;text-align:center;border:2px solid #1553cf;border-radius:28px;padding:9px 12px;color:#1553cf;text-decoration:none;font-weight:600}.tb a[aria-current]{background:#1553cf;color:#fff}.nx{display:block;background:#1553cf;color:#fff;margin-top:36px}
+.jp{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:14px}.jp a{color:#1553cf;padding:6px 0}.hb{position:sticky;top:66px;z-index:2;margin:16px 0 0;border:2px solid #1553cf;border-radius:24px;background:#fff;color:#1553cf;font:600 17px "Segoe UI",Tahoma,sans-serif;padding:8px 20px;cursor:pointer}.hb[aria-pressed=true]{background:#1553cf;color:#fff}
+.u{border-top:2px solid #d3deef;padding:22px 0 26px}.u h2{font-size:26px}.u .tb{margin:16px 0 0}@media print{.tb,.jp,.hb,.nx{display:none}}.df{padding:11px 0;border-top:1px solid #d3deef}.dt{font:700 20px/1.35 Cambria,Georgia,serif;color:#1553cf;direction:ltr;text-align:left}.de{direction:ltr;text-align:left}.tx{background:#e9f0fd;color:#0b2f86;border-radius:14px;padding:10px 16px;margin:12px 0}h3 small[dir]{display:block;margin:0;text-align:right}.bl li{width:auto;border-radius:0;padding:7px 0 7px 24px;position:relative;direction:ltr;text-align:left}.bl li::before{content:'';position:absolute;left:3px;top:17px;width:9px;height:9px;border-radius:50%;background:#1553cf}.bl span{display:block}.bl .ar{direction:rtl;text-align:right}.tw{overflow-x:auto}@media(max-width:430px){.w4{min-width:460px}}details{margin-top:44px;border-top:3px solid #1553cf;padding-top:18px}summary{cursor:pointer;font:700 24px/1.4 Cambria,Georgia,serif;color:#0b2f86}@media print{.df,li{break-inside:avoid}}h3[id^=t]{scroll-margin-top:36px}pre{direction:ltr;text-align:left;margin:10px 0 0;overflow-x:auto;font:14px/1.55 Consolas,"Courier New",monospace;tab-size:2}.cd{border:1px solid #d3deef;border-radius:10px;padding:12px 14px;color:#111;background:#fff}.cd b{color:#1553cf;font-weight:700}.cd i{color:#1d6b3a;font-style:normal}.cd s{color:#5b6472;text-decoration:none}.ou{background:#0b2f86;color:#fff;border-radius:10px;padding:10px 14px}.er{background:#fff;color:#b3261e;border:1px solid #b3261e;border-radius:10px;padding:10px 14px;white-space:pre-wrap;overflow-wrap:anywhere}.lb{direction:ltr;text-align:left;font-size:15px;color:#565d6b;margin-top:8px}.lb+pre{margin-top:2px}figure{margin:14px 0 0;direction:ltr;text-align:left}figure img{display:block;max-width:100%;height:auto;border:1px solid #d3deef;border-radius:8px}figcaption{font-size:15px;color:#565d6b}.tg{display:inline-block;font:600 14px "Segoe UI",sans-serif;color:#fff;background:#0b2f86;border-radius:12px;padding:1px 10px;margin-left:8px}.hide ol>li:not(.on) .z{visibility:hidden}.tx{overflow-wrap:break-word}@media(max-width:430px){pre{font-size:12px}.cd,.ou{padding:9px 8px}ol>li pre{margin-left:-30px}ol>li{padding-left:30px}}@media print{pre{white-space:pre-wrap}.cd{break-inside:avoid}}h2>span:only-child{color:#111;font:700 30px/1.3 Cambria,"Noto Serif",Georgia,serif}.ou{white-space:pre-wrap}.win{display:inline-block;border:1px solid #7f8899;border-radius:8px 8px 0 0;overflow:hidden;margin-top:10px;max-width:100%}.win p{direction:ltr;text-align:left;font:14px "Segoe UI",sans-serif;padding:5px 10px;border-bottom:1px solid #d3deef;color:#111}.win img{display:block;max-width:100%;height:auto}.mt{color:#565d6b;font-size:16px}.big{border-top:3px solid #1553cf;margin-top:46px;padding-top:16px;font-size:27px}h4.qh{margin-top:26px}</style></head><body><nav aria-label="المحاضرات"><div><a class="h" href="../">الرئيسية</a><a href="../1/" aria-label="محاضرة 1">1</a><a href="../2/" aria-label="محاضرة 2">2</a><a href="../3/" aria-label="محاضرة 3">3</a><a href="../4/" aria-label="محاضرة 4">4</a><a href="../5/" aria-label="محاضرة 5">5</a><a href="../6/" aria-label="محاضرة 6">6</a></div></nav><main><h2><span>بنك الأسئلة<small>6 نماذج، 78 سؤال بأسلوب الدكتورة</small></span></h2><div class="tb"><a href="../exams/">امتحانات الدكتورة</a><a href="../bank/" aria-current=page>بنك الأسئلة</a></div><p class="tx">الأسئلة دي مكتوبة على طريقة الامتحانات، ومش أسئلة الدكتورة نفسها. دوس "اخفي الإجابات"، وحل النموذج كله على ورقة، وبعدها المس كل سؤال وراجع.</p><div class="jp"><a href="#t0">نموذج 1</a><a href="#t1">نموذج 2</a><a href="#t2">نموذج 3</a><a href="#t3">نموذج 4</a><a href="#t4">نموذج 5</a><a href="#t5">نموذج 6</a></div><button class="hb" aria-pressed="false">اخفي الإجابات</button><h3 class="big" id="t0">نموذج 1</h3><p class="mt">زي الفاينل: 45 درجة، ساعتين</p><h4 class="qh" dir="ltr">Q1: True or False</h4><ol><li><p class="q">Encapsulation is achieved by making the attributes private and providing get and set methods.</p><p class="a"><b>True</b></p></li><li><p class="q">Constructors are inherited by the subclass.</p><p class="a"><b>False</b></p><p class="w">بنناديهم بـ <bdi dir="ltr">super()</bdi>.</p></li><li><p class="q">An ArrayList has a fixed size.</p><p class="a"><b>False</b></p><p class="w">دي الـ <bdi dir="ltr">array</bdi> العادية.</p></li><li><p class="q">GridLayout divides the container into equally sized rectangles.</p><p class="a"><b>True</b></p></li><li><p class="q">A final variable can be changed after it is initialized.</p><p class="a"><b>False</b></p></li></ol><h4 class="qh" dir="ltr">Q2: Choose the correct answer</h4><ol><li><p class="q">What is encapsulation in Java?</p><ul><li><i>A</i>Ability to take many forms</li><li><i>B</i>Creating a class from another class</li><li class=ok><i>C</i>Hiding sensitive data from users</li><li><i>D</i>Hiding implementation details</li></ul><p class="w">فرّق: <bdi dir="ltr">data</bdi> تبقى <bdi dir="ltr">encapsulation</bdi>، و <bdi dir="ltr">details</bdi> تبقى <bdi dir="ltr">abstraction</bdi>.</p></li><li><p class="q">Which keyword is used to inherit a class?</p><ul><li class=ok><i>A</i>extends</li><li><i>B</i>implements</li><li><i>C</i>super</li><li><i>D</i>import</li></ul></li><li><p class="q">Which method returns the number of elements in an ArrayList?</p><ul><li><i>A</i>length()</li><li><i>B</i>count()</li><li><i>C</i>get()</li><li class=ok><i>D</i>size()</li></ul><p class="w">الـ <bdi dir="ltr">length</bdi> بتاعة الـ <bdi dir="ltr">array</bdi> العادية.</p></li><li><p class="q">Which layout manager is the default for JPanel?</p><ul><li><i>A</i>BorderLayout</li><li class=ok><i>B</i>FlowLayout</li><li><i>C</i>GridLayout</li><li><i>D</i>BoxLayout</li></ul></li><li><p class="q">Which class cannot be extended?</p><ul><li><i>A</i>Abstract class</li><li><i>B</i>Public class</li><li class=ok><i>C</i>Final class</li><li><i>D</i>Parent class</li></ul></li></ol><h4 class="qh" dir="ltr">Q3: Answer the following questions</h4><ol><li><p class="q">A. Write a comparison between Method Overloading and Method Overriding.</p><div class="z"><div class="tw"><table dir="ltr"><tr><th>Overloading</th><th>Overriding</th></tr><tr><td>In the same class</td><td>In the parent and child classes</td></tr><tr><td>Same name, different parameters</td><td>Same name, same parameters</td></tr><tr><td>Does not need inheritance</td><td>Needs inheritance (IS-A)</td></tr></table></div></div></li><li><p class="q">B. Write a Java program to create an abstract class Employee with the calculateSalary() method. Create two classes FullTime and PartTime that extend it.</p><div class="z"><pre class="cd" tabindex="0"><code><b>abstract</b> <b>class</b> Employee {
+  <b>abstract</b> <b>double</b> calculateSalary();
+}
+<b>class</b> FullTime <b>extends</b> Employee {
+  <b>double</b> salary;
+  FullTime(<b>double</b> salary) {
+    <b>this</b>.salary = salary;
+  }
+  <b>double</b> calculateSalary() {
+    <b>return</b> salary;
+  }
+}
+<b>class</b> PartTime <b>extends</b> Employee {
+  <b>int</b> hours;
+  <b>double</b> price;
+  PartTime(<b>int</b> hours, <b>double</b> price) {
+    <b>this</b>.hours = hours;
+    <b>this</b>.price = price;
+  }
+  <b>double</b> calculateSalary() {
+    <b>return</b> hours * price;
+  }
+}
+<s>// inside main</s>
+Employee e1 = <b>new</b> FullTime(5000);
+Employee e2 = <b>new</b> PartTime(20, 50);
+System.out.println(e1.calculateSalary());
+System.out.println(e2.calculateSalary());</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">5000.0
+1000.0</pre></div></li><li><p class="q">C. Write the output for the following code.</p><pre class="cd" tabindex="0"><code><b>import</b> java.util.ArrayList;
+<b>class</b> Student {
+  String name;
+  <b>int</b> age;
+  Student(String n, <b>int</b> a) {
+    name = n;
+    age = a;
+  }
+}
+<b>public</b> <b>class</b> Main {
+  <b>public</b> <b>static</b> <b>void</b> main(String[] args) {
+    ArrayList&lt;Student&gt; list = <b>new</b> ArrayList&lt;&gt;();
+    list.add(<b>new</b> Student(<i>"sara"</i>, 20));
+    list.add(<b>new</b> Student(<i>"ali"</i>, 22));
+    list.add(0, <b>new</b> Student(<i>"mona"</i>, 19));
+    list.set(1, <b>new</b> Student(<i>"omar"</i>, 25));
+    System.out.println(list.get(0).name);
+    System.out.println(list.get(1).age);
+    System.out.println(list.get(2).name);
+    System.out.println(list.size());
+  }
+}</code></pre><div class="z"><p class="lb">Output</p><pre class="ou" tabindex="0">mona
+25
+ali
+3</pre><p class="w">بعد <bdi dir="ltr">add(0)</bdi> الترتيب: <bdi dir="ltr">mona</bdi> و <bdi dir="ltr">sara</bdi> و <bdi dir="ltr">ali</bdi>. وبعد <bdi dir="ltr">set(1): omar</bdi> بدل <bdi dir="ltr">sara</bdi>.</p></div></li></ol><h3 class="big" id="t1">نموذج 2</h3><p class="mt">زي الفاينل: 45 درجة، ساعتين</p><h4 class="qh" dir="ltr">Q1: True or False</h4><ol><li><p class="q">A constructor must have the same name as the class.</p><p class="a"><b>True</b></p></li><li><p class="q">An interface can be instantiated directly.</p><p class="a"><b>False</b></p></li><li><p class="q">The static block is executed before the main method.</p><p class="a"><b>True</b></p></li><li><p class="q">Swing is platform independent.</p><p class="a"><b>True</b></p></li><li><p class="q">In BorderLayout, each region can have many components directly.</p><p class="a"><b>False</b></p><p class="w">واحد بس، أو <bdi dir="ltr">panel</bdi> جواها.</p></li></ol><h4 class="qh" dir="ltr">Q2: Choose the correct answer</h4><ol><li><p class="q">Which keyword refers to the current object?</p><ul><li><i>A</i>super</li><li class=ok><i>B</i>this</li><li><i>C</i>static</li><li><i>D</i>new</li></ul></li><li><p class="q">What happens if you do not write any constructor?</p><ul><li><i>A</i>Compile error</li><li><i>B</i>The class becomes abstract</li><li><i>C</i>No object can be created</li><li class=ok><i>D</i>Java creates a default constructor</li></ul></li><li><p class="q">How many interfaces can a class implement?</p><ul><li class=ok><i>A</i>One or more</li><li><i>B</i>Only one</li><li><i>C</i>None</li><li><i>D</i>Exactly two</li></ul></li><li><p class="q">Which method displays the JFrame on the screen?</p><ul><li><i>A</i>setSize()</li><li><i>B</i>show(true)</li><li class=ok><i>C</i>setVisible(true)</li><li><i>D</i>setTitle()</li></ul></li><li><p class="q">What is the output of Collections.sort() on [33, 15, 20]?</p><ul><li><i>A</i>[33, 20, 15]</li><li><i>B</i>[20, 15, 33]</li><li><i>C</i>[33, 15, 20]</li><li class=ok><i>D</i>[15, 20, 33]</li></ul></li></ol><h4 class="qh" dir="ltr">Q3: Answer the following questions</h4><ol><li><p class="q">A. Write a comparison between Upcasting and Downcasting.</p><div class="z"><div class="tw"><table dir="ltr"><tr><th>Upcasting</th><th>Downcasting</th></tr><tr><td>Child object to parent reference</td><td>Parent reference to child reference</td></tr><tr><td>Done automatically</td><td>Needs a cast: (Child)</td></tr><tr><td>Parent p = new Child();</td><td>Child c = (Child) p;</td></tr><tr><td>Generalization, Widening</td><td>Casting to a subtype</td></tr></table></div></div></li><li><p class="q">B. Write a class Student that demonstrates encapsulation. The grade must be between 0 and 100.</p><div class="z"><pre class="cd" tabindex="0"><code><b>class</b> Student {
+  <b>private</b> String name;
+  <b>private</b> <b>double</b> grade;
+  <b>public</b> <b>void</b> setName(String name) {
+    <b>this</b>.name = name;
+  }
+  <b>public</b> String getName() {
+    <b>return</b> name;
+  }
+  <b>public</b> <b>void</b> setGrade(<b>double</b> grade) {
+    <b>if</b> (grade &gt;= 0 &amp;&amp; grade &lt;= 100)
+      <b>this</b>.grade = grade;
+    <b>else</b>
+      System.out.println(<i>"invalid grade"</i>);
+  }
+  <b>public</b> <b>double</b> getGrade() {
+    <b>return</b> grade;
+  }
+}
+<s>// inside main</s>
+Student s = <b>new</b> Student();
+s.setName(<i>"ali"</i>);
+s.setGrade(150);
+s.setGrade(90);
+System.out.println(s.getName() + <i>" "</i> + s.getGrade());</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">invalid grade
+ali 90.0</pre></div></li><li><p class="q">C. Write the output for the following code.</p><pre class="cd" tabindex="0"><code><b>class</b> A {
+  <b>static</b> <b>int</b> count = 0;
+  A() {
+    count++;
+    System.out.println(<i>"Constructor A"</i>);
+  }
+}
+<b>class</b> B <b>extends</b> A {
+  B() {
+    <b>super</b>();
+    count++;
+    System.out.println(<i>"Constructor B"</i>);
+  }
+}
+<b>public</b> <b>class</b> Main {
+  <b>static</b> {
+    System.out.println(<i>"static block"</i>);
+  }
+  <b>public</b> <b>static</b> <b>void</b> main(String[] args) {
+    A x = <b>new</b> A();
+    B y = <b>new</b> B();
+    System.out.println(A.count);
+  }
+}</code></pre><div class="z"><p class="lb">Output</p><pre class="ou" tabindex="0">static block
+Constructor A
+Constructor A
+Constructor B
+3</pre><p class="w">الـ <bdi dir="ltr">static block</bdi> أول حاجة. و <bdi dir="ltr">new B()</bdi> شغّلت <bdi dir="ltr">constructor</bdi> الأب الأول.</p></div></li></ol><h3 class="big" id="t2">نموذج 3</h3><p class="mt">زي الفاينل: 45 درجة، ساعتين</p><h4 class="qh" dir="ltr">Q1: True or False</h4><ol><li><p class="q">Method overloading needs inheritance.</p><p class="a"><b>False</b></p><p class="w">في نفس الـ <bdi dir="ltr">class</bdi>.</p></li><li><p class="q">An abstract method has no body.</p><p class="a"><b>True</b></p></li><li><p class="q">An enum represents a group of constants.</p><p class="a"><b>True</b></p></li><li><p class="q">setBounds() sets the position and the size of a component.</p><p class="a"><b>True</b></p></li><li><p class="q">HIDE_ON_CLOSE exits the application.</p><p class="a"><b>False</b></p><p class="w">بيخفي الشاشة بس.</p></li></ol><h4 class="qh" dir="ltr">Q2: Choose the correct answer</h4><ol><li><p class="q">Which symbol is used to define a generic type?</p><ul><li class=ok><i>A</i>&lt;T&gt;</li><li><i>B</i>(T)</li><li><i>C</i>[T]</li><li><i>D</i>{T}</li></ul></li><li><p class="q">What is an anonymous class?</p><ul><li><i>A</i>A class with no methods</li><li><i>B</i>A final class</li><li class=ok><i>C</i>A class without a name</li><li><i>D</i>A class with private fields</li></ul></li><li><p class="q">Which method is called when a button is clicked?</p><ul><li><i>A</i>addActionListener()</li><li><i>B</i>setText()</li><li><i>C</i>clickButton()</li><li class=ok><i>D</i>actionPerformed()</li></ul></li><li><p class="q">What is the type of inheritance if class C extends B and B extends A?</p><ul><li><i>A</i>Single</li><li class=ok><i>B</i>Multilevel</li><li><i>C</i>Hierarchical</li><li><i>D</i>Multiple</li></ul></li><li><p class="q">Which wrapper class is used for int in an ArrayList?</p><ul><li class=ok><i>A</i>Integer</li><li><i>B</i>Int</li><li><i>C</i>Number</li><li><i>D</i>Double</li></ul></li></ol><h4 class="qh" dir="ltr">Q3: Answer the following questions</h4><ol><li><p class="q">A. Write a comparison between Array and ArrayList in Java.</p><div class="z"><div class="tw"><table dir="ltr"><tr><th>Array</th><th>ArrayList</th></tr><tr><td>Fixed size</td><td>Dynamic size</td></tr><tr><td>Cannot add or remove elements</td><td>Can add or remove elements anytime</td></tr><tr><td>Can store primitive types</td><td>Stores objects only (Integer, String...)</td></tr><tr><td>Built in the language</td><td>In the java.util package</td></tr></table></div></div></li><li><p class="q">B. Write a Java program that stores 4 numbers in an ArrayList and prints them sorted, then the minimum and the maximum.</p><div class="z"><pre class="cd" tabindex="0"><code><b>import</b> java.util.ArrayList;
+<b>import</b> java.util.Collections;
+<b>public</b> <b>class</b> Main {
+  <b>public</b> <b>static</b> <b>void</b> main(String[] args) {
+    ArrayList&lt;Integer&gt; nums = <b>new</b> ArrayList&lt;&gt;();
+    nums.add(33);
+    nums.add(15);
+    nums.add(20);
+    nums.add(8);
+    Collections.sort(nums);
+    <b>for</b> (<b>int</b> n : nums)
+      System.out.println(n);
+    System.out.println(Collections.min(nums));
+    System.out.println(Collections.max(nums));
+  }
+}</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">8
+15
+20
+33
+8
+33</pre></div></li><li><p class="q">C. Write the output for the following code.</p><pre class="cd" tabindex="0"><code><b>import</b> java.awt.*;
+<b>import</b> javax.swing.*;
+<b>class</b> MyWindow <b>extends</b> JFrame {
+  MyWindow() {
+    setTitle(<i>"Grid Window"</i>);
+    setLayout(<b>new</b> GridLayout(2, 3, 5, 5));
+    <b>for</b> (<b>int</b> i = 1; i &lt;= 5; i++)
+      add(<b>new</b> JButton(<i>"B"</i> + i));
+    setSize(300, 200);
+    setDefaultCloseOperation(EXIT_ON_CLOSE);
+    setVisible(<b>true</b>);
+  }
+}
+<s>// inside main</s>
+<b>new</b> MyWindow();</code></pre><div class="z"><div class="win"><p>Grid Window</p><img src="../img/gridq.webp" width="284" height="161" alt="Grid Window" loading="lazy"></div><p class="a">A window titled "Grid Window" (300 × 200) with a grid of 2 rows and 3 columns: B1, B2, B3 in the first row, B4, B5 in the second row, and one empty cell.</p><p class="w"><bdi dir="ltr">5</bdi> زراير في <bdi dir="ltr">6</bdi> خانات، فآخر خانة فاضية.</p></div></li></ol><h3 class="big" id="t3">نموذج 4</h3><p class="mt">زي الفاينل: 45 درجة، ساعتين</p><h4 class="qh" dir="ltr">Q1: True or False</h4><ol><li><p class="q">A subclass can access the private fields of its superclass directly.</p><p class="a"><b>False</b></p><p class="w">عن طريق <bdi dir="ltr">get</bdi> و <bdi dir="ltr">set</bdi>.</p></li><li><p class="q">A static variable is shared by all objects of the class.</p><p class="a"><b>True</b></p></li><li><p class="q">An inner class can access the private members of the outer class.</p><p class="a"><b>True</b></p></li><li><p class="q">The method remove(0) deletes the first element of the ArrayList.</p><p class="a"><b>True</b></p></li><li><p class="q">An interface can contain non-static, non-final variables.</p><p class="a"><b>False</b></p><p class="w">كله <bdi dir="ltr">static</bdi> و <bdi dir="ltr">final</bdi>.</p></li></ol><h4 class="qh" dir="ltr">Q2: Choose the correct answer</h4><ol><li><p class="q">What is method overloading in Java?</p><ul><li><i>A</i>Redefining a parent method in a subclass</li><li class=ok><i>B</i>Same method name with different parameters</li><li><i>C</i>Hiding data from users</li><li><i>D</i>Calling the parent constructor</li></ul></li><li><p class="q">Which statement about a static method is true?</p><ul><li><i>A</i>It needs an object</li><li><i>B</i>It accesses all attributes</li><li><i>C</i>It cannot be called</li><li class=ok><i>D</i>It is called by the class name</li></ul></li><li><p class="q">Which layout puts components into a single row or a single column?</p><ul><li><i>A</i>GridLayout</li><li><i>B</i>BorderLayout</li><li class=ok><i>C</i>BoxLayout</li><li><i>D</i>CardLayout</li></ul></li><li><p class="q">Which one is a Swing container?</p><ul><li class=ok><i>A</i>JPanel</li><li><i>B</i>JButton</li><li><i>C</i>JLabel</li><li><i>D</i>JTextField</li></ul></li><li><p class="q">Which keyword prevents a method from being overridden?</p><ul><li><i>A</i>static</li><li><i>B</i>private</li><li><i>C</i>abstract</li><li class=ok><i>D</i>final</li></ul></li></ol><h4 class="qh" dir="ltr">Q3: Answer the following questions</h4><ol><li><p class="q">A. Write a comparison between Encapsulation and Abstraction.</p><div class="z"><div class="tw"><table dir="ltr"><tr><th>Encapsulation</th><th>Abstraction</th></tr><tr><td>Hides the data</td><td>Hides the implementation details</td></tr><tr><td>private fields with get and set</td><td>abstract class and interface</td></tr><tr><td>Example: private balance</td><td>Example: motorbike brake()</td></tr></table></div></div></li><li><p class="q">B. Write a Java program that displays a window with a button. When the button is clicked, a text field shows "Hello".</p><div class="z"><pre class="cd" tabindex="0"><code><b>import</b> java.awt.event.*;
+<b>import</b> javax.swing.*;
+<s>// inside main</s>
+JFrame f = <b>new</b> JFrame(<i>"Button Example"</i>);
+f.setSize(400, 300);
+f.setLayout(<b>null</b>);
+JTextField t = <b>new</b> JTextField();
+t.setBounds(50, 50, 150, 20);
+JButton b = <b>new</b> JButton(<i>"Click Here"</i>);
+b.setBounds(50, 100, 100, 30);
+b.addActionListener(<b>new</b> ActionListener() {
+  <b>public</b> <b>void</b> actionPerformed(ActionEvent e) {
+    t.setText(<i>"Hello"</i>);
+  }
+});
+f.add(t);
+f.add(b);
+f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+f.setVisible(<b>true</b>);</code></pre><p class="w">احفظ هيكل <bdi dir="ltr">addActionListener</bdi> كويس.</p></div></li><li><p class="q">C. Write the output for the following code.</p><pre class="cd" tabindex="0"><code><b>class</b> Mobile {
+  <b>double</b> price = 1000;
+  <b>double</b> calcPrice() {
+    <b>return</b> price;
+  }
+}
+<b>class</b> Android <b>extends</b> Mobile {
+  <b>double</b> calcPrice() {
+    <b>return</b> price - (price * 10 / 100);
+  }
+}
+<b>class</b> IOS <b>extends</b> Mobile {
+  <b>double</b> calcPrice() {
+    <b>return</b> price - (price * 5 / 100);
+  }
+}
+<b>public</b> <b>class</b> Main {
+  <b>public</b> <b>static</b> <b>void</b> main(String[] args) {
+    Mobile m;
+    m = <b>new</b> Mobile();
+    System.out.println(m.calcPrice());
+    m = <b>new</b> Android();
+    System.out.println(m.calcPrice());
+    m = <b>new</b> IOS();
+    System.out.println(m.calcPrice());
+  }
+}</code></pre><div class="z"><p class="lb">Output</p><pre class="ou" tabindex="0">1000.0
+900.0
+950.0</pre><p class="w">ده مثال محل الموبايلات من محاضرة <bdi dir="ltr">2</bdi>: متغير واحد، وكل مرة نسخة مختلفة.</p></div></li></ol><h3 class="big" id="t4">نموذج 5</h3><p class="mt">زي الفاينل: 45 درجة، ساعتين</p><h4 class="qh" dir="ltr">Q1: True or False</h4><ol><li><p class="q">Polymorphism means many forms.</p><p class="a"><b>True</b></p></li><li><p class="q">A class can extend more than one class in Java.</p><p class="a"><b>False</b></p><p class="w"><bdi dir="ltr">extends</bdi> لواحد بس.</p></li><li><p class="q">An anonymous class can implement an interface.</p><p class="a"><b>True</b></p></li><li><p class="q">setPreferredSize() guarantees the exact size of the component.</p><p class="a"><b>False</b></p></li><li><p class="q">The first index in an ArrayList is 1.</p><p class="a"><b>False</b></p><p class="w"><bdi dir="ltr">0</bdi></p></li></ol><h4 class="qh" dir="ltr">Q2: Choose the correct answer</h4><ol><li><p class="q">Which of the following is true about an abstract class?</p><ul><li><i>A</i>It must have only abstract methods</li><li><i>B</i>It cannot have a constructor</li><li class=ok><i>C</i>It can have abstract and non-abstract methods</li><li><i>D</i>It cannot be inherited</li></ul></li><li><p class="q">What is the default value of a String field?</p><ul><li class=ok><i>A</i>null</li><li><i>B</i>0</li><li><i>C</i>""</li><li><i>D</i>false</li></ul></li><li><p class="q">How do you create an object of an inner class?</p><ul><li><i>A</i>new Inner()</li><li><i>B</i>Inner.new Outer()</li><li><i>C</i>Outer.Inner()</li><li class=ok><i>D</i>outer.new Inner()</li></ul></li><li><p class="q">Which method centers the window on the screen?</p><ul><li><i>A</i>setLocation(0, 0)</li><li class=ok><i>B</i>setLocationRelativeTo(null)</li><li><i>C</i>setCenter()</li><li><i>D</i>setLayout(null)</li></ul></li><li><p class="q">Which method removes all the elements of an ArrayList?</p><ul><li><i>A</i>delete()</li><li><i>B</i>remove()</li><li class=ok><i>C</i>clear()</li><li><i>D</i>empty()</li></ul></li></ol><h4 class="qh" dir="ltr">Q3: Answer the following questions</h4><ol><li><p class="q">A. Write a comparison between FlowLayout, GridLayout and BorderLayout.</p><div class="z"><div class="tw"><table dir="ltr"><tr><th>Flow</th><th>Grid</th><th>Border</th></tr><tr><td>Row, then next row</td><td>Equal cells</td><td>5 regions</td></tr><tr><td>Preferred size</td><td>Same size for all</td><td>Center takes the rest</td></tr><tr><td>Default of JPanel</td><td>Used for a calculator</td><td>Default of JFrame</td></tr></table></div></div></li><li><p class="q">B. What is Downcasting in Java? Explain with an example code.</p><div class="z"><pre class="cd" tabindex="0"><code><b>class</b> Parent {
+  <b>void</b> show() {
+    System.out.println(<i>"parent"</i>);
+  }
+}
+<b>class</b> Child <b>extends</b> Parent {
+  <b>void</b> childData() {
+    System.out.println(<i>"child data"</i>);
+  }
+}
+<s>// inside main</s>
+Parent p = <b>new</b> Child();  <s>// upcasting</s>
+Child c = (Child) p;  <s>// downcasting</s>
+c.childData();</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">child data</pre><p class="w">التعريف: <bdi dir="ltr">Converting a reference of a parent class into a reference of its child class</bdi>.</p></div></li><li><p class="q">C. Write the output for the following code.</p><pre class="cd" tabindex="0"><code><b>import</b> java.util.*;
+<b>public</b> <b>class</b> Main {
+  <b>public</b> <b>static</b> <b>void</b> main(String[] args) {
+    ArrayList&lt;String&gt; cars = <b>new</b> ArrayList&lt;&gt;();
+    cars.addAll(Arrays.asList(<i>"Volvo"</i>, <i>"BMW"</i>, <i>"Ford"</i>));
+    System.out.println(cars);
+    Collections.sort(cars);
+    System.out.println(cars);
+    Collections.reverse(cars);
+    System.out.println(cars);
+    cars.remove(<i>"Ford"</i>);
+    cars.add(1, <i>"Mazda"</i>);
+    System.out.println(cars);
+    System.out.println(cars.size());
+  }
+}</code></pre><div class="z"><p class="lb">Output</p><pre class="ou" tabindex="0">[Volvo, BMW, Ford]
+[BMW, Ford, Volvo]
+[Volvo, Ford, BMW]
+[Volvo, Mazda, BMW]
+3</pre></div></li></ol><h3 class="big" id="t5">نموذج 6</h3><p class="mt">زي الفاينل: 45 درجة، ساعتين</p><h4 class="qh" dir="ltr">Q1: True or False</h4><ol><li><p class="q">Overriding is also called late binding.</p><p class="a"><b>True</b></p></li><li><p class="q">A class that has an abstract method must be declared abstract.</p><p class="a"><b>True</b></p></li><li><p class="q">AWT is newer than Swing.</p><p class="a"><b>False</b></p><p class="w">أقدم.</p></li><li><p class="q">A ButtonGroup allows only one radio button to be selected.</p><p class="a"><b>True</b></p><p class="w">من فاينل <bdi dir="ltr">2026</bdi>.</p></li><li><p class="q">Collections.reverse() sorts the list in descending order.</p><p class="a"><b>False</b></p><p class="w">بتقلب الترتيب بس.</p></li></ol><h4 class="qh" dir="ltr">Q2: Choose the correct answer</h4><ol><li><p class="q">Which concept allows a new class to be created from an existing class?</p><ul><li><i>A</i>Abstraction</li><li><i>B</i>Encapsulation</li><li><i>C</i>Polymorphism</li><li class=ok><i>D</i>Inheritance</li></ul></li><li><p class="q">Which method returns an array of all enum constants?</p><ul><li class=ok><i>A</i>values()</li><li><i>B</i>all()</li><li><i>C</i>size()</li><li><i>D</i>getAll()</li></ul></li><li><p class="q">Which statement is correct?</p><ul><li><i>A</i>Child c = new Parent();</li><li class=ok><i>B</i>Parent p = new Child();</li><li><i>C</i>Shape s = new Shape(); (abstract)</li><li><i>D</i>int x = "5";</li></ul></li><li><p class="q">What is the purpose of a JTabbedPane?</p><ul><li><i>A</i>To write text</li><li><i>B</i>To choose one option</li><li class=ok><i>C</i>To show several panels as tabs</li><li><i>D</i>To close the window</li></ul><p class="w">من فاينل <bdi dir="ltr">2026</bdi>.</p></li><li><p class="q">What does pack() do?</p><ul><li><i>A</i>Closes the window</li><li class=ok><i>B</i>Fits the window to its components</li><li><i>C</i>Hides the window</li><li><i>D</i>Adds a border</li></ul></li></ol><h4 class="qh" dir="ltr">Q3: Answer the following questions</h4><ol><li><p class="q">A. Write a comparison between AWT and Swing.</p><div class="z"><div class="tw"><table dir="ltr"><tr><th>AWT</th><th>Swing</th></tr><tr><td>Older</td><td>Built on top of AWT</td></tr><tr><td>Platform dependent</td><td>Platform independent</td></tr><tr><td>Uses OS widgets</td><td>Painted by Java (lightweight)</td></tr></table></div></div></li><li><p class="q">B. Write an example code demonstrating Multilevel Inheritance.</p><div class="z"><pre class="cd" tabindex="0"><code><b>class</b> Animal {
+  <b>void</b> eat() { System.out.println(<i>"eating..."</i>); }
+}
+<b>class</b> Dog <b>extends</b> Animal {
+  <b>void</b> bark() { System.out.println(<i>"barking..."</i>); }
+}
+<b>class</b> BabyDog <b>extends</b> Dog {
+  <b>void</b> weep() { System.out.println(<i>"weeping..."</i>); }
+}
+<s>// inside main</s>
+BabyDog d = <b>new</b> BabyDog();
+d.eat();
+d.bark();
+d.weep();</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">eating...
+barking...
+weeping...</pre></div></li><li><p class="q">C. Write the output for the following code.</p><pre class="cd" tabindex="0"><code><b>import</b> java.awt.*;
+<b>import</b> javax.swing.*;
+<b>class</b> BorderWindow <b>extends</b> JFrame {
+  BorderWindow() {
+    setTitle(<i>"Border Window"</i>);
+    setLayout(<b>new</b> BorderLayout());
+    add(<b>new</b> JButton(<i>"North"</i>), BorderLayout.NORTH);
+    add(<b>new</b> JButton(<i>"South"</i>), BorderLayout.SOUTH);
+    add(<b>new</b> JButton(<i>"East"</i>), BorderLayout.EAST);
+    add(<b>new</b> JButton(<i>"West"</i>), BorderLayout.WEST);
+    add(<b>new</b> JButton(<i>"Center"</i>), BorderLayout.CENTER);
+    setSize(300, 200);
+    setDefaultCloseOperation(EXIT_ON_CLOSE);
+    setVisible(<b>true</b>);
+  }
+}
+<s>// inside main</s>
+<b>new</b> BorderWindow();</code></pre><div class="z"><div class="win"><p>Border Window</p><img src="../img/borderq.webp" width="284" height="161" alt="Border Window" loading="lazy"></div><p class="a">A window titled "Border Window" (300 × 200) with five buttons: North on top, South at the bottom, West on the left, East on the right, and Center takes the remaining space.</p></div></li></ol><a class="nx" href="../exams/">امتحانات الدكتورة</a></main><script>const b=document.querySelector('.hb'),m=document.querySelector('main');b.onclick=()=>{const h=m.classList.toggle('hide');b.setAttribute('aria-pressed',h);b.textContent=h?'اظهر الإجابات':'اخفي الإجابات';m.querySelectorAll('.on').forEach(x=>x.classList.remove('on'))};m.onclick=e=>{const l=e.target.closest('ol>li');if(l&&m.classList.contains('hide'))l.classList.toggle('on')}</script></body></html>

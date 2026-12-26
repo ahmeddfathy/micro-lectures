@@ -1,0 +1,123 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="icon" href="data:,"><title>Java 2، محاضرة 1: أسئلة محلولة</title><style>*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px}body{margin:0;background:#fff;color:#111;font:18px/1.6 "Segoe UI",Tahoma,Arial,sans-serif}main{max-width:820px;margin:auto;padding:26px 18px 60px}p,dl,dd,ul,ol{margin:0;padding:0}
+h1,h2,h3,h4{font-family:Cambria,"Noto Serif",Georgia,serif;margin:0;line-height:1.3}h1{font-size:clamp(34px,8vw,48px);text-align:right}.i{margin-top:8px;color:#0b2f86;max-width:40em}
+nav{position:sticky;top:0;background:#fff;border-bottom:2px solid #d3deef;z-index:3}nav div{max-width:820px;margin:auto;padding:10px 18px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}nav a{width:42px;height:42px;border:2px solid #1553cf;border-radius:50%;display:grid;place-items:center;text-decoration:none;color:#1553cf;font:700 18px Consolas,monospace}nav a:hover{background:#e9f0fd}nav button{height:42px;margin-inline-start:auto;border:2px solid #1553cf;border-radius:22px;background:#fff;color:#1553cf;font:600 16px "Segoe UI",Tahoma,sans-serif;padding:0 16px;cursor:pointer}nav button[aria-pressed=true]{background:#1553cf;color:#fff}:focus-visible{outline:3px solid #ffb020;outline-offset:2px}
+section{margin-top:44px;border-top:3px solid #1553cf;padding-top:22px}h2{display:flex;gap:16px;font-size:30px}h2>span:first-child{color:#1553cf;font:400 44px/1 Consolas,monospace}h2 small{display:block;font:16px/1.5 "Segoe UI",sans-serif;color:#565d6b;text-align:right}
+h3{font-size:24px;margin:34px 0 8px;color:#0b2f86}h3 small{font:16px "Segoe UI",sans-serif;color:#565d6b;margin-inline-start:10px}h4{font-size:20px;margin:24px 0 8px}h4[dir]{text-align:left}
+dl>div{border-top:1px solid #d3deef;padding:9px 0}dt{font:700 20px/1.35 Cambria,Georgia,serif;color:#1553cf;direction:ltr;text-align:left}dd[lang]{direction:ltr;text-align:left}.ar,.w{color:#0b2f86;font-size:17px}
+.f{direction:ltr;text-align:left;white-space:pre-wrap;font:700 17px/1.5 Consolas,monospace;background:#e9f0fd;color:#0b2f86;border-radius:10px;padding:8px 14px;margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:16px;text-align:left}th,td{border-bottom:1px solid #d3deef;padding:8px 10px 8px 0;vertical-align:top;overflow-wrap:break-word}th{color:#1553cf}@media(max-width:430px){table{font-size:15px}th,td{padding-right:7px}}
+.n{color:#565d6b;font-size:16px}ol{counter-reset:q;list-style:none}ol>li{counter-increment:q;border-top:1px solid #d3deef;padding:12px 0 12px 44px;position:relative;break-inside:avoid;direction:ltr;text-align:left}ol>li::before{content:counter(q);position:absolute;left:0;top:12px;font:700 18px/1.6 Consolas,monospace;color:#1553cf}
+.q{font-weight:600}.a{white-space:pre-line;margin-top:4px;color:#0b2f86}.a b{color:#1553cf}.w{direction:rtl;text-align:right;margin-top:4px}ul{list-style:none;margin-top:6px}ul li{padding:3px 10px;border-radius:10px;width:fit-content;max-width:100%}ul i{font:700 16px Consolas,monospace;margin-right:10px;color:#565d6b}ul .ok{background:#1553cf;color:#fff;font-weight:600}ul .ok i{color:#fff}
+.hide ol>li{cursor:pointer}.hide ol>li:not(.on) :is(.a,.w){visibility:hidden}.hide ol>li:not(.on) .ok,.hide ol>li:not(.on) .ok i{background:none;color:inherit;font-weight:400}.hide ol>li:not(.on) .ok i{color:#565d6b;font-weight:700}
+@media print{nav{display:none}body{font-size:11.5pt}main{max-width:none;padding:0}section{break-before:page;margin:0}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}dl>div,tr{break-inside:avoid}h3,h4{break-after:avoid}}h3[id^=t]{scroll-margin-top:36px}.nav2{gap:6px}nav a.on{background:#1553cf;color:#fff}nav a.h{width:auto;padding:0 12px;border-radius:22px;font:600 16px "Segoe UI",Tahoma,sans-serif}@media(max-width:430px){nav a{width:36px;height:40px}nav div{gap:6px;padding:10px 14px}nav a.h{padding:0 9px}}section{border:0;margin-top:0;padding-top:0}html{scroll-padding-top:86px}
+.tb{display:flex;gap:10px;margin:22px 0 6px}.tb a,.nx{flex:1;text-align:center;border:2px solid #1553cf;border-radius:28px;padding:9px 12px;color:#1553cf;text-decoration:none;font-weight:600}.tb a[aria-current]{background:#1553cf;color:#fff}.nx{display:block;background:#1553cf;color:#fff;margin-top:36px}
+.jp{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:14px}.jp a{color:#1553cf;padding:6px 0}.hb{position:sticky;top:66px;z-index:2;margin:16px 0 0;border:2px solid #1553cf;border-radius:24px;background:#fff;color:#1553cf;font:600 17px "Segoe UI",Tahoma,sans-serif;padding:8px 20px;cursor:pointer}.hb[aria-pressed=true]{background:#1553cf;color:#fff}
+.u{border-top:2px solid #d3deef;padding:22px 0 26px}.u h2{font-size:26px}.u .tb{margin:16px 0 0}@media print{.tb,.jp,.hb,.nx{display:none}}.df{padding:11px 0;border-top:1px solid #d3deef}.dt{font:700 20px/1.35 Cambria,Georgia,serif;color:#1553cf;direction:ltr;text-align:left}.de{direction:ltr;text-align:left}.tx{background:#e9f0fd;color:#0b2f86;border-radius:14px;padding:10px 16px;margin:12px 0}h3 small[dir]{display:block;margin:0;text-align:right}.bl li{width:auto;border-radius:0;padding:7px 0 7px 24px;position:relative;direction:ltr;text-align:left}.bl li::before{content:'';position:absolute;left:3px;top:17px;width:9px;height:9px;border-radius:50%;background:#1553cf}.bl span{display:block}.bl .ar{direction:rtl;text-align:right}.tw{overflow-x:auto}@media(max-width:430px){.w4{min-width:460px}}details{margin-top:44px;border-top:3px solid #1553cf;padding-top:18px}summary{cursor:pointer;font:700 24px/1.4 Cambria,Georgia,serif;color:#0b2f86}@media print{.df,li{break-inside:avoid}}h3[id^=t]{scroll-margin-top:36px}pre{direction:ltr;text-align:left;margin:10px 0 0;overflow-x:auto;font:14px/1.55 Consolas,"Courier New",monospace;tab-size:2}.cd{border:1px solid #d3deef;border-radius:10px;padding:12px 14px;color:#111;background:#fff}.cd b{color:#1553cf;font-weight:700}.cd i{color:#1d6b3a;font-style:normal}.cd s{color:#5b6472;text-decoration:none}.ou{background:#0b2f86;color:#fff;border-radius:10px;padding:10px 14px}.er{background:#fff;color:#b3261e;border:1px solid #b3261e;border-radius:10px;padding:10px 14px;white-space:pre-wrap;overflow-wrap:anywhere}.lb{direction:ltr;text-align:left;font-size:15px;color:#565d6b;margin-top:8px}.lb+pre{margin-top:2px}figure{margin:14px 0 0;direction:ltr;text-align:left}figure img{display:block;max-width:100%;height:auto;border:1px solid #d3deef;border-radius:8px}figcaption{font-size:15px;color:#565d6b}.tg{display:inline-block;font:600 14px "Segoe UI",sans-serif;color:#fff;background:#0b2f86;border-radius:12px;padding:1px 10px;margin-left:8px}.hide ol>li:not(.on) .z{visibility:hidden}.tx{overflow-wrap:break-word}@media(max-width:430px){pre{font-size:12px}.cd,.ou{padding:9px 8px}ol>li pre{margin-left:-30px}ol>li{padding-left:30px}}@media print{pre{white-space:pre-wrap}.cd{break-inside:avoid}}</style></head><body><nav aria-label="المحاضرات"><div><a class="h" href="../../">الرئيسية</a><a href="../../1/" class=on aria-label="محاضرة 1">1</a><a href="../../2/" aria-label="محاضرة 2">2</a><a href="../../3/" aria-label="محاضرة 3">3</a><a href="../../4/" aria-label="محاضرة 4">4</a><a href="../../5/" aria-label="محاضرة 5">5</a><a href="../../6/" aria-label="محاضرة 6">6</a></div></nav><main><h2><span>1</span><span>الـ <bdi dir="ltr">Class</bdi> والوراثة<small lang="en" dir="ltr">Classes, constructors, encapsulation, inheritance</small></span></h2><div class="tb"><a href="../">الملخص</a><a href="../questions/" aria-current=page>حل الأسئلة (26)</a></div><div class="jp"><a href="#t0"><bdi dir="ltr">Tasks</bdi> الدكتورة (4)</a><a href="#t1">صح وغلط (6)</a><a href="#t2">اختيار من متعدد (8)</a><a href="#t3">الناتج إيه؟ (3)</a><a href="#t4">فين الغلطة؟ (1)</a><a href="#t5">مقالي (4)</a></div><button class="hb" aria-pressed="false">اخفي الإجابات</button><h3 id="t0"><bdi dir="ltr">Tasks</bdi> الدكتورة<small>4</small></h3><ol><li><p class="q">Create a class Person with a method displayInfo() that prints "I am a person". Create a class Student that inherits from Person and has a method study(). Write a main program to test it.</p><div class="z"><pre class="cd" tabindex="0"><code><b>class</b> Person {
+  <b>void</b> displayInfo() {
+    System.out.println(<i>"I am a person"</i>);
+  }
+}
+<b>class</b> Student <b>extends</b> Person {
+  <b>void</b> study() {
+    System.out.println(<i>"I am studying"</i>);
+  }
+}
+<s>// inside main</s>
+Student s = <b>new</b> Student();
+s.displayInfo();
+s.study();</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">I am a person
+I am studying</pre></div></li><li><p class="q">Create a base class Vehicle with a method start(). Create a class Car that extends Vehicle with method drive(). Create a class ElectricCar that extends Car with method charge(). Demonstrate calling all methods from ElectricCar.</p><div class="z"><pre class="cd" tabindex="0"><code><b>class</b> Vehicle {
+  <b>void</b> start() { System.out.println(<i>"start"</i>); }
+}
+<b>class</b> Car <b>extends</b> Vehicle {
+  <b>void</b> drive() { System.out.println(<i>"drive"</i>); }
+}
+<b>class</b> ElectricCar <b>extends</b> Car {
+  <b>void</b> charge() { System.out.println(<i>"charge"</i>); }
+}
+<s>// inside main</s>
+ElectricCar e = <b>new</b> ElectricCar();
+e.start();
+e.drive();
+e.charge();</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">start
+drive
+charge</pre><p class="w">دي <bdi dir="ltr">Multilevel inheritance</bdi>.</p></div></li><li><p class="q">Create a class BankAccount with methods deposit() and withdraw(). Demonstrate data hiding by making the balance private.</p><div class="z"><pre class="cd" tabindex="0"><code><b>class</b> BankAccount {
+  <b>private</b> <b>double</b> balance;
+  <b>public</b> <b>void</b> deposit(<b>double</b> amount) {
+    <b>if</b> (amount &gt; 0) balance += amount;
+  }
+  <b>public</b> <b>void</b> withdraw(<b>double</b> amount) {
+    <b>if</b> (amount &gt; 0 &amp;&amp; amount &lt;= balance)
+      balance -= amount;
+    <b>else</b>
+      System.out.println(<i>"not allowed"</i>);
+  }
+  <b>public</b> <b>double</b> getBalance() { <b>return</b> balance; }
+}
+<s>// inside main</s>
+BankAccount b = <b>new</b> BankAccount();
+b.deposit(500);
+b.withdraw(200);
+b.withdraw(1000);
+System.out.println(b.getBalance());</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">not allowed
+300.0</pre></div></li><li><p class="q">Create a class with a parameterized constructor and show constructor overloading.</p><div class="z"><pre class="cd" tabindex="0"><code><b>class</b> Book {
+  String title;
+  <b>int</b> pages;
+  Book() {
+    title = <i>"none"</i>;
+  }
+  Book(String t) {
+    title = t;
+  }
+  Book(String t, <b>int</b> p) {
+    title = t;
+    pages = p;
+  }
+}
+<s>// inside main</s>
+Book a = <b>new</b> Book();
+Book b = <b>new</b> Book(<i>"Java"</i>);
+Book c = <b>new</b> Book(<i>"Java 2"</i>, 300);
+System.out.println(a.title + <i>" "</i> + a.pages);
+System.out.println(b.title + <i>" "</i> + b.pages);
+System.out.println(c.title + <i>" "</i> + c.pages);</code></pre><p class="lb">Output</p><pre class="ou" tabindex="0">none 0
+Java 0
+Java 2 300</pre></div></li></ol><h3 id="t1">صح وغلط<small>6</small></h3><ol><li><p class="q">A constructor can have the return type void.</p><p class="a"><b>False</b></p><p class="w">ملوش <bdi dir="ltr">return type</bdi> خالص.</p></li><li><p class="q">Many objects can be created from one class.</p><p class="a"><b>True</b></p></li><li><p class="q">A private field can be accessed directly from another class.</p><p class="a"><b>False</b></p><p class="w">لازم <bdi dir="ltr">get</bdi> و <bdi dir="ltr">set</bdi>.</p></li><li><p class="q">If you write only the get method, the attribute becomes read-only.</p><p class="a"><b>True</b></p></li><li><p class="q">In hierarchical inheritance, many classes inherit from one parent.</p><p class="a"><b>True</b></p></li><li><p class="q">A setter is also called an accessor.</p><p class="a"><b>False</b></p><p class="w">الـ <bdi dir="ltr">setter</bdi> اسمه <bdi dir="ltr">mutator</bdi>.</p></li></ol><h3 id="t2">اختيار من متعدد<small>8</small></h3><ol><li><p class="q">An object is</p><ul><li><i>A</i>a method of a class</li><li class=ok><i>B</i>an instance of a class</li><li><i>C</i>a package</li><li><i>D</i>a keyword</li></ul></li><li><p class="q">Which keyword is used to perform inheritance?</p><ul><li><i>A</i>implements</li><li><i>B</i>inherits</li><li class=ok><i>C</i>extends</li><li><i>D</i>super</li></ul></li><li><p class="q">The default value of a boolean field is</p><ul><li><i>A</i>true</li><li><i>B</i>0</li><li><i>C</i>null</li><li class=ok><i>D</i>false</li></ul></li><li><p class="q">The class that inherits is called</p><ul><li class=ok><i>A</i>subclass</li><li><i>B</i>superclass</li><li><i>C</i>base class</li><li><i>D</i>parent class</li></ul></li><li><p class="q">Fields represent the <u>&emsp;&emsp;&emsp;</u> of the object.</p><ul><li><i>A</i>behaviour</li><li class=ok><i>B</i>state</li><li><i>C</i>name</li><li><i>D</i>type</li></ul></li><li><p class="q">A → B → C is</p><ul><li><i>A</i>Single inheritance</li><li><i>B</i>Hierarchical inheritance</li><li class=ok><i>C</i>Multilevel inheritance</li><li><i>D</i>No inheritance</li></ul></li><li><p class="q">The relationship between a subclass and its superclass is</p><ul><li><i>A</i>"has a"</li><li><i>B</i>"uses a"</li><li><i>C</i>"part of"</li><li class=ok><i>D</i>"is a"</li></ul></li><li><p class="q">To achieve encapsulation, fields are declared as</p><ul><li class=ok><i>A</i>private</li><li><i>B</i>public</li><li><i>C</i>static</li><li><i>D</i>final</li></ul></li></ol><h3 id="t3">الناتج إيه؟<small>3</small></h3><ol><li><p class="q">What is the output?</p><pre class="cd" tabindex="0"><code><b>class</b> A {
+  <b>int</b> x = 5;
+  A() { x = 10; }
+}
+<s>// inside main</s>
+A a = <b>new</b> A();
+System.out.println(a.x);</code></pre><div class="z"><p class="lb">Output</p><pre class="ou" tabindex="0">10</pre><p class="w">الـ <bdi dir="ltr">constructor</bdi> اشتغل بعد القيمة <bdi dir="ltr">5</bdi> وغيّرها.</p></div></li><li><p class="q">What is the output?</p><pre class="cd" tabindex="0"><code><b>class</b> Counter {
+  <b>private</b> <b>int</b> c;
+  <b>void</b> add() { c++; }
+  <b>int</b> get() { <b>return</b> c; }
+}
+<s>// inside main</s>
+Counter c1 = <b>new</b> Counter();
+Counter c2 = <b>new</b> Counter();
+c1.add();
+c1.add();
+c2.add();
+System.out.println(c1.get() + <i>" "</i> + c2.get());</code></pre><div class="z"><p class="lb">Output</p><pre class="ou" tabindex="0">2 1</pre><p class="w">كل <bdi dir="ltr">object</bdi> له <bdi dir="ltr">c</bdi> لوحده.</p></div></li><li><p class="q">What is the output?</p><pre class="cd" tabindex="0"><code><b>class</b> Box {
+  Box() { System.out.println(<i>"empty"</i>); }
+  Box(<b>int</b> n) { System.out.println(<i>"size "</i> + n); }
+}
+<s>// inside main</s>
+<b>new</b> Box(4);
+<b>new</b> Box();</code></pre><div class="z"><p class="lb">Output</p><pre class="ou" tabindex="0">size 4
+empty</pre><p class="w"><bdi dir="ltr">Java</bdi> بتختار الـ <bdi dir="ltr">constructor</bdi> حسب اللي بعته.</p></div></li></ol><h3 id="t4">فين الغلطة؟<small>1</small></h3><ol><li><p class="q">Find the error.</p><pre class="cd" tabindex="0"><code><b>class</b> Animal {
+  <b>void</b> eat() { }
+}
+<b>class</b> Dog <b>extends</b> Animal {
+  <b>void</b> bark() { }
+}
+<s>// inside main</s>
+Animal a = <b>new</b> Animal();
+a.bark();</code></pre><div class="z"><p class="lb">Compile error</p><pre class="er">error: cannot find symbol</pre><p class="w">الأب مبيعرفش حاجات الابن. الوراثة من فوق لتحت بس.</p></div></li></ol><h3 id="t5">مقالي<small>4</small></h3><ol><li><p class="q">Differentiate between a class and an object.</p><p class="a">Class: the prototype (sketch) that has the fields and methods.
+Object: an instance created from the class with new, with its own values.</p></li><li><p class="q">What is a constructor? Mention its rules and types.</p><p class="a">It is similar to a method and is invoked when an object is created.
+Rules: same name as the class, no return type.
+Types: No-Arg, Parameterized, Default.</p></li><li><p class="q">What is encapsulation and why do we use it?</p><p class="a">Hiding sensitive data by private attributes with public get and set methods.
+Why: better control, read-only or write-only attributes, flexibility, more security.</p></li><li><p class="q">Explain the types of inheritance.</p><p class="a">Single: B extends A.
+Multilevel: B extends A, C extends B.
+Hierarchical: B and C both extend A.</p></li></ol><a class="nx" href="../../2/">المحاضرة 2</a></main><script>const b=document.querySelector('.hb'),m=document.querySelector('main');b.onclick=()=>{const h=m.classList.toggle('hide');b.setAttribute('aria-pressed',h);b.textContent=h?'اظهر الإجابات':'اخفي الإجابات';m.querySelectorAll('.on').forEach(x=>x.classList.remove('on'))};m.onclick=e=>{const l=e.target.closest('ol>li');if(l&&m.classList.contains('hide'))l.classList.toggle('on')}</script></body></html>
