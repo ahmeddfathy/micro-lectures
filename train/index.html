@@ -1,0 +1,85 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="icon" href="data:,"><title>اتدرب: الـ registers</title><style>
+:root{--b:#1553cf;--d:#0b2f86;--p:#e9f0fd;--l:#d3deef;--g:#565d6b;--r:#b3261e;--se:Cambria,"Noto Serif",Georgia,serif;--m:Consolas,"Courier New",monospace}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#fff;color:#111;font:19px/1.7 "Segoe UI",Tahoma,Arial,sans-serif}main{max-width:640px;margin:auto;padding:28px 20px 60px}
+h1{font:700 38px/1.3 var(--se);margin:0}h2{font:700 27px/1.4 var(--se);margin:0;text-wrap:balance}p{margin:0}button,input{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid #ffb020;outline-offset:3px}bdi{unicode-bidi:isolate}
+.g{color:var(--g);font-size:17px}a{color:var(--b)}
+.st{list-style:none;margin:26px 0;padding:0}.st button{display:flex;width:100%;gap:18px;align-items:center;text-align:right;background:none;border:0;border-top:1px solid var(--l);padding:16px 0}
+.st i{font:700 22px var(--m);width:56px;height:56px;border-radius:50%;border:3px solid var(--b);color:var(--b);display:grid;place-items:center;flex:none}.st .ok i{background:var(--b);color:#fff}.st b{display:block;font-size:20px;line-height:1.4}.st small{color:var(--g);font-size:16px;display:block}.st .now b{color:var(--b)}
+.main{display:block;width:100%;background:var(--b);color:#fff;border:0;border-radius:30px;padding:13px 22px;font-weight:700;margin-top:24px}
+.top{display:flex;align-items:center;gap:14px;margin-bottom:34px}.x{width:44px;height:44px;border-radius:50%;border:2px solid var(--l);background:#fff;font-size:22px;line-height:1;flex:none}.bar{flex:1;height:10px;border-radius:9px;background:var(--p);overflow:hidden}.bar i{display:block;height:100%;background:var(--b);transition:width .35s}
+.card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px}.big{width:168px;height:168px;border-radius:50%;background:var(--b);color:#fff;display:grid;place-items:center;font:700 56px var(--m)}.big.s{font-size:44px}.card svg{width:22px;height:44px;stroke:var(--b);stroke-width:3;fill:none}
+.nm{font:700 30px/1.3 var(--se);direction:ltr}.use{font-size:21px;color:var(--d);max-width:26em}.hook{background:var(--p);color:var(--d);border-radius:14px;padding:10px 20px;margin-top:10px}
+.q{text-align:center}.q .big{margin:14px auto 0}.def{font:22px/1.5 var(--se);direction:ltr;text-align:left;margin-top:12px}.ask{font-size:22px;margin-top:12px;color:var(--d)}
+.op{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}.op button{min-height:66px;border:2px solid var(--l);border-radius:16px;background:#fff;font:700 20px/1.3 var(--m);padding:8px 10px;direction:ltr}@media(hover:hover){.op button:hover:enabled{border-color:var(--b)}}.op .good{background:var(--b);border-color:var(--b);color:#fff}.op .bad{border-color:var(--r);color:var(--r);text-decoration:line-through}
+.fb{margin-top:22px;min-height:40px}.fb .t{font-weight:700;font-size:21px}.fb .no{color:var(--r)}.cmp{border-top:1px solid var(--l);padding:10px 0;display:flex;gap:14px;align-items:baseline}.cmp b{font:700 20px var(--m);color:var(--b);min-width:56px;direction:ltr}
+.in{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px;direction:ltr}.in input{width:86px;height:86px;border-radius:50%;border:3px solid var(--l);text-align:center;font:700 26px var(--m);text-transform:uppercase;background:#fff}.in input.good{background:var(--b);border-color:var(--b);color:#fff}.in input.bad{border-color:var(--r);color:var(--r)}
+.links{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:22px}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><main id="M"></main><script>
+// c code, n name, u Arabic use, h memory hook, d lecture definition with the name blanked
+const S=[
+{t:'الأربعة الأساسيين',s:'AX, BX, CX, DX',k:'registers العامة',ask:'اختصار إيه؟',it:[
+{c:'AX',n:'Accumulator',u:'بتاع الحساب: العمليات الحسابية والمنطقية، وناتجها بيتجمع فيه.',h:'A يعني Accumulator، المجمّع: بيجمّع الناتج.',d:'____ is used with the arithmetic and logic operations.'},
+{c:'BX',n:'Base index',u:'بيشيل عنوان بداية البيانات في الذاكرة.',h:'B يعني Base، القاعدة: البيانات بتبدأ منين.',d:'____ sometimes holds the offset address of a location in the memory.'},
+{c:'CX',n:'Count',u:'العدّاد: بيعد التكرار في loop و shift و rotate.',h:'C يعني Count: بيعد.',d:'____ is used as a counter for instructions such as shift, rotate and loop.'},
+{c:'DX',n:'Data',u:'بيشيل جزء من ناتج الضرب، ورقم الـ port في الـ I/O.',h:'D يعني Data: بيشيل الحمل الزيادة عن AX في الضرب.',d:'____ holds a part of the result from a multiplication, and the I/O port number.'}]},
+{t:'المؤشرات',s:'SP, BP, SI, DI, IP',k:'registers المؤشرات',ask:'اختصار إيه؟',it:[
+{c:'SP',n:'Stack Pointer',u:'على قمة الـ stack دايمًا، ومع PUSH و POP.',h:'S يعني Stack: واقف على آخر طبق في الرصة.',d:'____ addresses the stack memory. It is used with the PUSH and POP instructions.'},
+{c:'BP',n:'Base Pointer',u:'بيوصل لبيانات (array) جوه الـ stack.',h:'B يعني Base: قاعدة جوه الـ stack توصل منها لأي مكان.',d:'____ is used to address an array of data in the stack memory.'},
+{c:'SI',n:'Source Index',u:'البيانات جاية منين، في تعليمات الـ string.',h:'S يعني Source: المصدر.',d:'____ often addresses source string data for the string instructions.'},
+{c:'DI',n:'Destination Index',u:'البيانات رايحة فين، في تعليمات الـ string.',h:'D يعني Destination: الوجهة.',d:'____ often addresses destination string data for the string instructions.'},
+{c:'IP',n:'Instruction Pointer',u:'عنوان التعليمة الجاية اللي هتتنفذ.',h:'I يعني Instruction: التعليمة اللي عليها الدور.',d:'____ addresses the next instruction in the code segment.'}]},
+{t:'الـ segments',s:'CS, DS, SS, ES',k:'segment registers',ask:'اختصار إيه؟',it:[
+{c:'CS',n:'Code Segment',u:'بداية المنطقة اللي فيها الكود (البرنامج).',h:'C يعني Code.',d:'____ is a section of memory that holds the programs and procedures used by the microprocessor.'},
+{c:'DS',n:'Data Segment',u:'بداية المنطقة اللي فيها معظم بيانات البرنامج.',h:'D يعني Data.',d:'____ is a section of memory that contains most data used by a program.'},
+{c:'SS',n:'Stack Segment',u:'بداية منطقة الـ stack.',h:'أول S يعني Stack.',d:'____ defines the area of memory used for the stack.'},
+{c:'ES',n:'Extra Segment',u:'منطقة بيانات إضافية، لوجهة تعليمات الـ string.',h:'E يعني Extra: زيادة.',d:'____ is an additional data segment used by some string instructions to hold destination data.'}]},
+{t:'مين بيمشي مع مين',s:'CS مع IP، وأخواتها',k:'',ask:'بيمشي مع مين؟',pair:1,it:[
+{c:'CS',n:'IP',u:'عنوان التعليمة.',h:'الكود محتاج يعرف التعليمة الجاية: CS مع IP.',d:'Instruction address: ____ with IP.'},
+{c:'SS',n:'SP / BP',u:'عنوان في الـ stack.',h:'الاتنين اللي بتوع الـ stack: SP و BP.',d:'Stack address: ____ with SP or BP.'},
+{c:'DS',n:'BX / SI / DI',u:'عنوان بيانات.',h:'أي عنوان بيانات عادي بيمشي مع DS.',d:'Data address: ____ with BX, SI or DI.'},
+{c:'ES',n:'DI (string)',u:'وجهة تعليمات الـ string.',h:'الوجهة DI، في المنطقة الزيادة ES.',d:'String destination address: ____ with DI.'}]},
+{t:'الـ flags بتاعة النتيجة',s:'CF, PF, AF, ZF, SF, OF',k:'status flags',ask:'اختصار إيه؟',it:[
+{c:'CF',n:'Carry',u:'بـ 1 لو فيه carry في الجمع أو borrow في الطرح.',h:'C يعني Carry: باقي معاك واحد.',d:'____ = 1 if there is a carry after addition or a borrow after subtraction.'},
+{c:'ZF',n:'Zero',u:'بـ 1 لو الناتج صفر.',h:'Z يعني Zero. بالعكس: الناتج صفر، هي 1.',d:'____ = 1 if the result is zero.'},
+{c:'SF',n:'Sign',u:'بـ 1 لو الناتج سالب.',h:'S يعني Sign: الإشارة.',d:'____ = 1 if the result is a negative number.'},
+{c:'OF',n:'Overflow',u:'بـ 1 لو ناتج أرقام بإشارة خرج بره المدى.',h:'O يعني Overflow: الكوباية فاضت.',d:'____ = 1 if the signed result is out of range.'},
+{c:'PF',n:'Parity',u:'بـ 1 لو عدد الوحايد زوجي.',h:'P يعني Parity: زوجي ولا فردي.',d:'____ = 1 if the result contains an even number of 1’s.'},
+{c:'AF',n:'Auxiliary carry',u:'بـ 1 لو فيه carry في النص، بين أول 4 bits واللي بعدهم.',h:'A يعني Auxiliary: carry مساعد في نص الرقم.',d:'____ = 1 if there is a carry between the low and high nibble.'}]},
+{t:'الـ flags بتاعة التحكم',s:'TF, IF, DF',k:'control flags',ask:'اختصار إيه؟',it:[
+{c:'TF',n:'Trap',u:'بـ 1 المعالج ينفذ تعليمة واحدة ويقف (single-step).',h:'T يعني Trap: فخ بيوقفك بعد كل خطوة.',d:'____ = 1 if the μP works in the single-step mode.'},
+{c:'IF',n:'Interrupt',u:'بـ 1 المعالج بيقبل المقاطعة.',h:'I يعني Interrupt: مسموح حد يقاطعني؟',d:'____ = 1 if the μP enables the maskable interrupt.'},
+{c:'DF',n:'Direction',u:'بـ 1 العنوان بيقل، وبـ 0 بيزيد، في تعليمات الـ string.',h:'D يعني Direction: الاتجاه.',d:'____ selects the increment or decrement mode for the string instructions.'}]}];
+const M=document.getElementById('M'),KEY='micro-train1';let P={ok:[],bad:{}};try{P=Object.assign(P,JSON.parse(localStorage.getItem(KEY)))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){}},sh=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const fx=t=>t.replace(/[A-Za-z][A-Za-z0-9/ -]*[A-Za-z0-9]|[A-Z]/g,'<bdi dir="ltr">$&</bdi>');
+let Q=[],cur=null,total=0,got=0,st=-1,tm=0,miss=[];
+function home(){clearTimeout(tm);cur=null;const nx=S.findIndex((_,i)=>!P.ok.includes(i)),bad=Object.values(P.bad).filter(x=>x>0).length;
+M.innerHTML=`<h1>احفظ الـ registers</h1><p class="g">6 محطات صغيرة. كل محطة: الاسم، بعده التعريف، وبعده تكتبهم من دماغك.</p>
+<button class="main" id="go">${nx<0?'اختبار على الكل':P.ok.length?'كمّل: '+fx(S[nx].t):'ابدأ أول محطة'}</button>
+<ol class="st">${S.map((s,i)=>`<li class="${P.ok.includes(i)?'ok':i===nx?'now':''}"><button data-i="${i}"><i>${P.ok.includes(i)?'✓':i+1}</i><span><b>${fx(s.t)}</b><small>${s.pair?fx(s.s):'<bdi dir="ltr">'+s.s+'</bdi>'}</small></span></button></li>`).join('')}
+<li><button id="mix"><i>؟</i><span><b>اختبار مخلوط</b><small>10 أسئلة${bad?'، واللي بتغلط فيه بييجي الأول':' من كل المحطات'}</small></span></button></li></ol>
+<div class="links"><a href="../">شرح المحاضرات</a><a href="../summary/">الملخص التفاعلي</a></div>`;
+M.querySelector('#go').onclick=()=>nx<0?mix():start(nx);M.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>start(+b.dataset.i));M.querySelector('#mix').onclick=mix;scrollTo(0,0)}
+const q=(i,j,k)=>({i,j,k});
+function start(i){st=i;miss=[];const s=S[i],n=s.it.length;Q=[];
+for(let j=0;j<n;j++){Q.push(q(i,j,'learn'));if(j)Q.push(q(i,j,'name'),q(i,j-1,j%2?'name':'code'))}
+sh(s.it.keys()).forEach(j=>Q.push(q(i,j,'use')));sh(s.it.keys()).forEach(j=>Q.push(q(i,j,'def')));if(!s.pair)Q.push(q(i,0,'type'));total=Q.length;got=0;next()}
+function mix(){st=-1;miss=[];const all=S.flatMap((s,i)=>s.it.map((_,j)=>[i,j]));const w=([i,j])=>P.bad[i+'-'+j]||0;Q=sh(all).sort((a,b)=>w(b)-w(a)).slice(0,10);Q=sh(Q).map(([i,j],x)=>q(i,j,['def','use','name'][x%3]));total=Q.length;got=0;next()}
+function shell(h){M.innerHTML=`<div class="top"><button class="x" aria-label="خروج">×</button><div class="bar" role="progressbar" aria-label="التقدم" aria-valuenow="${got}" aria-valuemax="${total}"><i style="width:${got/total*100}%"></i></div></div>${h}`;M.querySelector('.x').onclick=home;scrollTo(0,0)}
+function next(){clearTimeout(tm);cur=Q.shift();if(!cur)return end();const s=S[cur.i],a=s.it[cur.j],big=x=>`<div class="big ${x.length>2?'s':''}"><bdi dir="ltr">${x}</bdi></div>`;
+if(cur.k==='learn'){shell(`<div class="card">${big(a.c)}<svg viewBox="0 0 22 44" aria-hidden="true"><path d="M11 2V40M3 32l8 9 8-9"/></svg><p class="nm">${a.n}</p><p class="use">${fx(a.u)}</p><p class="hook">${fx(a.h)}</p></div><button class="main">حفظته</button>`);const b=M.querySelector('.main');b.onclick=()=>{got++;next()};b.focus({preventScroll:true});return}
+if(cur.k==='type'){shell(`<div class="q"><h2>اكتب الـ ${s.it.length} من دماغك</h2><p class="g">${fx(s.k)}، بأي ترتيب</p><form><div class="in">${s.it.map((_,x)=>`<input maxlength="2" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="خانة ${x+1}">`).join('')}</div><button class="main">صحّح</button></form><div class="fb" aria-live="polite"></div></div>`);
+const f=M.querySelector('form'),I=[...f.querySelectorAll('input')];I[0].focus({preventScroll:true});I.forEach((e,x)=>e.oninput=()=>{if(e.value.length===2&&I[x+1])I[x+1].focus()});
+f.onsubmit=e=>{e.preventDefault();const left=s.it.map(z=>z.c);I.forEach(e=>{const v=e.value.trim().toUpperCase(),p=left.indexOf(v);e.className=p<0?'bad':'good';if(p>=0)left.splice(p,1)});const fb=M.querySelector('.fb');
+if(!left.length){got++;fb.innerHTML='<p class="t">كلهم صح.</p>';f.querySelector('.main').remove();go(fb,'خلّص المحطة')}else{fb.innerHTML=`<p class="t no">ناقصك ${left.length}</p>`+left.map(c=>{const z=s.it.find(z=>z.c===c);return `<p class="cmp"><b>؟؟</b><span>${fx(z.u)}</span></p>`}).join('')+'<button type="button" class="main">وريني الناقص</button>';fb.querySelector('.main').onclick=()=>{fb.innerHTML=`<p class="t">الناقص: <bdi dir="ltr">${left.join(', ')}</bdi></p><p class="g">اكتبهم في الخانات الغلط وصحّح تاني.</p>`}}};return}
+const toName=cur.k==='name',ops=sh([cur.j,...sh([...s.it.keys()].filter(x=>x!==cur.j)).slice(0,3)]);
+shell(`<div class="q"><h2>${toName?fx(s.ask):cur.k==='code'?(s.pair?'مين الـ segment؟':'أنهي واحد؟'):'مين ده؟'}</h2>${toName?big(a.c):cur.k==='code'?`<p class="nm">${a.n}</p>`:cur.k==='def'?`<p class="def">${a.d}</p>`:`<p class="ask">${fx(a.u)}</p>`}<div class="op">${ops.map(x=>`<button data-x="${x}">${toName?s.it[x].n:s.it[x].c}</button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`);
+M.querySelectorAll('.op button').forEach(b=>b.onclick=()=>{const x=+b.dataset.x,ok=x===cur.j,id=cur.i+'-'+cur.j,fb=M.querySelector('.fb');M.querySelectorAll('.op button').forEach(z=>{z.disabled=true;if(+z.dataset.x===cur.j)z.className='good'});
+if(ok){got++;if(!cur.again&&P.bad[id])P.bad[id]--;save();fb.innerHTML='<p class="t">صح</p>';tm=setTimeout(next,750)}
+else{b.className='bad';P.bad[id]=Math.min(5,(P.bad[id]||0)+2);save();if(!miss.includes(a))miss.push(a);Q.splice(Math.min(2,Q.length),0,{...cur,again:1});const row=z=>`<p class="cmp"><b>${z.c}</b><span><bdi dir="ltr">${z.n}</bdi>: ${fx(z.u)}</span></p>`;fb.innerHTML=`<p class="t no">لأ، ده <bdi dir="ltr">${a.c}</bdi>. شوف الفرق:</p>${row(a)}${row(s.it[x])}`;go(fb,'فهمت')}})}
+function go(fb,t){const b=document.createElement('button');b.type='button';b.className='main';b.textContent=t;b.onclick=next;fb.append(b);b.focus({preventScroll:true});b.scrollIntoView({block:'nearest'})}
+function end(){if(st>=0&&!P.ok.includes(st)){P.ok.push(st);save()}const n=st>=0&&st+1<S.length?st+1:-1;
+M.innerHTML=`<div class="card" style="padding-top:30px"><div class="big">✓</div><h2 style="margin-top:14px">${st>=0?'خلصت: '+fx(S[st].t):'خلصت الاختبار'}</h2><p class="use">${miss.length?'راجع دول: <bdi dir="ltr">'+[...new Set(miss.map(z=>z.c))].join(', ')+'</bdi>':'من غير ولا غلطة.'}</p></div><button class="main">${n>=0?'اللي بعدها: '+fx(S[n].t):st>=0?'اختبار مخلوط':'اختبار تاني'}</button><div class="links"><a href="#" id="h">كل المحطات</a></div>`;
+M.querySelector('.main').onclick=()=>n>=0?start(n):mix();M.querySelector('#h').onclick=e=>{e.preventDefault();home()};scrollTo(0,0)}
+home();
+</script></body></html>
