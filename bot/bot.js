@@ -15,7 +15,7 @@ if(o.i)e.innerHTML=o.i;const s=document.createElement('span');s.textContent=n;e.
 const go=v=>()=>{path.push(v);draw()};
 function draw(){const [a,k,c]=path,d=D[a],t=d&&k!=null&&k!='all'?d.t[k]:null;let q,L,two=false;
 if(!d){q='هتذاكر أنهي مادة؟';two=true;L=D.map((d,i)=>opt(d.n,go(i),{i:`<svg viewBox="0 0 24 24" aria-hidden="true">${d.i}</svg>`,s:i==cur?'انت فيها دلوقتي':''}))}
-else if(k==null){q='عايز إيه فيها؟';two=true;L=d.t.map((t,i)=>opt(t[0],t[1].includes('#')?go(i):base+t[1]));L.unshift(opt('الكل',go('all'),{all:1}))}
+else if(k==null){q='تحب تذاكر إيه؟';two=true;L=d.t.map((t,i)=>opt(t[0],t[1].includes('#')?go(i):base+t[1]));L.unshift(opt('الكل',go('all'),{all:1}))}
 else if(c==null){q=d.w;L=d.c.map((n,i)=>opt(n,t?url(t,i+1):go(i+1),{i:`<b>${i+1}</b>`}));for(const [n,u] of t&&t[3]||[])L.push(opt(n,base+u,{i:'<b>M</b>'}));L.unshift(opt(d.al,base+(t?t[2]:d.p),{all:1}))}
 else{q='تبدأ بإيه؟';L=d.t.filter(t=>t[1].includes('#')).map(t=>opt(t[0],url(t,c)))}
 const cr=[d&&d.n,t?t[0]:k=='all'?'الكل':'',c&&d.u+' '+c].filter(Boolean).join('، ');
